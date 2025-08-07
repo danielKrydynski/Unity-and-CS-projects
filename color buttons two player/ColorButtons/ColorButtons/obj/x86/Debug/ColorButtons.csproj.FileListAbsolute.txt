@@ -1,0 +1,30 @@
+C:\Users\jim555\Documents\Visual Studio 2010\Projects\Demo 01 ColorButtons\ColorButtons\bin\x86\Debug\ColorButtons.exe
+C:\Users\jim555\Documents\Visual Studio 2010\Projects\Demo 01 ColorButtons\ColorButtons\bin\x86\Debug\ColorButtons.pdb
+C:\Users\jim555\Documents\Visual Studio 2010\Projects\Demo 01 ColorButtons\ColorButtons\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Users\jim555\Documents\Visual Studio 2010\Projects\Demo 01 ColorButtons\ColorButtons\obj\x86\Debug\Microsoft.Xna.Framework.RuntimeProfile.txt
+C:\Users\jim555\Documents\Visual Studio 2010\Projects\Demo 01 ColorButtons\ColorButtons\obj\x86\Debug\ColorButtons.exe
+C:\Users\jim555\Documents\Visual Studio 2010\Projects\Demo 01 ColorButtons\ColorButtons\obj\x86\Debug\ColorButtons.pdb
+C:\Users\jim555\Documents\Visual Studio 2010\Projects\ColorButtons\ColorButtons\bin\x86\Debug\ColorButtons.exe
+C:\Users\jim555\Documents\Visual Studio 2010\Projects\ColorButtons\ColorButtons\bin\x86\Debug\ColorButtons.pdb
+C:\Users\jim555\Documents\Visual Studio 2010\Projects\ColorButtons\ColorButtons\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Users\jim555\Documents\Visual Studio 2010\Projects\ColorButtons\ColorButtons\obj\x86\Debug\Microsoft.Xna.Framework.RuntimeProfile.txt
+C:\Users\jim555\Documents\Visual Studio 2010\Projects\ColorButtons\ColorButtons\obj\x86\Debug\ColorButtons.exe
+C:\Users\jim555\Documents\Visual Studio 2010\Projects\ColorButtons\ColorButtons\obj\x86\Debug\ColorButtons.pdb
+C:\Users\dfk318\Desktop\ColorButtons\ColorButtons\ColorButtons\bin\x86\Debug\ColorButtons.exe
+C:\Users\dfk318\Desktop\ColorButtons\ColorButtons\ColorButtons\bin\x86\Debug\ColorButtons.pdb
+C:\Users\dfk318\Desktop\ColorButtons\ColorButtons\ColorButtons\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Users\dfk318\Desktop\ColorButtons\ColorButtons\ColorButtons\obj\x86\Debug\Microsoft.Xna.Framework.RuntimeProfile.txt
+C:\Users\dfk318\Desktop\ColorButtons\ColorButtons\ColorButtons\obj\x86\Debug\ColorButtons.exe
+C:\Users\dfk318\Desktop\ColorButtons\ColorButtons\ColorButtons\obj\x86\Debug\ColorButtons.pdb
+L:\color buttons two player\ColorButtons\ColorButtons\bin\x86\Debug\ColorButtons.exe
+L:\color buttons two player\ColorButtons\ColorButtons\bin\x86\Debug\ColorButtons.pdb
+L:\color buttons two player\ColorButtons\ColorButtons\obj\x86\Debug\ResolveAssemblyReference.cache
+L:\color buttons two player\ColorButtons\ColorButtons\obj\x86\Debug\Microsoft.Xna.Framework.RuntimeProfile.txt
+L:\color buttons two player\ColorButtons\ColorButtons\obj\x86\Debug\ColorButtons.exe
+L:\color buttons two player\ColorButtons\ColorButtons\obj\x86\Debug\ColorButtons.pdb
+J:\color buttons two player\ColorButtons\ColorButtons\bin\x86\Debug\ColorButtons.exe
+J:\color buttons two player\ColorButtons\ColorButtons\bin\x86\Debug\ColorButtons.pdb
+J:\color buttons two player\ColorButtons\ColorButtons\obj\x86\Debug\ResolveAssemblyReference.cache
+J:\color buttons two player\ColorButtons\ColorButtons\obj\x86\Debug\Microsoft.Xna.Framework.RuntimeProfile.txt
+J:\color buttons two player\ColorButtons\ColorButtons\obj\x86\Debug\ColorButtons.exe
+J:\color buttons two player\ColorButtons\ColorButtons\obj\x86\Debug\ColorButtons.pdb

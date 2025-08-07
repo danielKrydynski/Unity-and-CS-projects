@@ -1,0 +1,5 @@
+C:\Users\jim555\Documents\Visual Studio 2010\Projects\Demo 01 ColorButtons\ColorButtons\Content\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Users\jim555\Documents\Visual Studio 2010\Projects\ColorButtons\ColorButtons\Content\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Users\dfk318\Desktop\ColorButtons\ColorButtons\ColorButtons\Content\obj\x86\Debug\ResolveAssemblyReference.cache
+L:\color buttons two player\ColorButtons\ColorButtons\Content\obj\x86\Debug\ResolveAssemblyReference.cache
+J:\color buttons two player\ColorButtons\ColorButtons\Content\obj\x86\Debug\ResolveAssemblyReference.cache

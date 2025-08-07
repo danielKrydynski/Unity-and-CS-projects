@@ -1,0 +1,86 @@
+# .gitignore for Unity, Visual Studio, and C# projects
+
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+
+# Unity Asset meta data
+*.pidb
+*.suo
+*.user
+*.userprefs
+*.unityproj
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+*.opendb.meta
+*.VC.db.meta
+
+# Unity auto-generated files
+*.csproj
+*.unityproj
+*.sln
+*.sln.docstates
+*.tmp
+*.temp
+*.bak
+*.swp
+*.lock
+*.log
+*.vs/
+
+# Crash and error logs
+sysinfo.txt
+*.stacktrace
+
+# Builds
+[Bb]uilds?/
+[Bb]in/
+[Dd]ebug/
+[Rr]elease/
+
+# Visual Studio
+.vs/
+*.dbmdl
+*.dbproj.schemaview
+*.pfx
+*.publish.xml
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+Desktop.ini
+$RECYCLE.BIN/
+
+# Other
+*.apk
+*.unitypackage
+*.aab
+*.apk.meta
+*.aab.meta
+*.unitypackage.meta
+
+# Rider
+.idea/
+*.sln.iml
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/

@@ -1,0 +1,69 @@
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2008
+
+Project("{D28F81DE-00BB-2CBB-F398-E71A682E747B}") = "PlayerPrefs DB Test", "Assembly-CSharp-firstpass.csproj", "{D9797894-1C4F-7205-038E-3E454B3EFA8D}"
+EndProject
+Project("{D28F81DE-00BB-2CBB-F398-E71A682E747B}") = "PlayerPrefs DB Test", "Assembly-CSharp.csproj", "{A9861FA3-5FB3-A249-40F3-EB909E6DB4C6}"
+EndProject
+Project("{D28F81DE-00BB-2CBB-F398-E71A682E747B}") = "PlayerPrefs DB Test", "Assembly-CSharp-Editor.csproj", "{9A56496D-28CF-C765-6928-5580E3CFD90C}"
+EndProject
+Project("{D28F81DE-00BB-2CBB-F398-E71A682E747B}") = "PlayerPrefs DB Test", "Assembly-UnityScript-firstpass.unityproj", "{96430118-B0B7-2DCC-0A17-02B7F7E8908F}"
+EndProject
+Project("{D28F81DE-00BB-2CBB-F398-E71A682E747B}") = "PlayerPrefs DB Test", "Assembly-UnityScript.unityproj", "{2DCA5B09-2D8E-6D5E-0D0F-7D1C2B2A47F2}"
+EndProject
+Project("{D28F81DE-00BB-2CBB-F398-E71A682E747B}") = "PlayerPrefs DB Test", "Assembly-UnityScript-Editor.unityproj", "{A7D53B09-1144-C62E-0249-2E1D38E43F74}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D9797894-1C4F-7205-038E-3E454B3EFA8D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D9797894-1C4F-7205-038E-3E454B3EFA8D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D9797894-1C4F-7205-038E-3E454B3EFA8D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D9797894-1C4F-7205-038E-3E454B3EFA8D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A9861FA3-5FB3-A249-40F3-EB909E6DB4C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A9861FA3-5FB3-A249-40F3-EB909E6DB4C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A9861FA3-5FB3-A249-40F3-EB909E6DB4C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A9861FA3-5FB3-A249-40F3-EB909E6DB4C6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9A56496D-28CF-C765-6928-5580E3CFD90C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9A56496D-28CF-C765-6928-5580E3CFD90C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9A56496D-28CF-C765-6928-5580E3CFD90C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9A56496D-28CF-C765-6928-5580E3CFD90C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{96430118-B0B7-2DCC-0A17-02B7F7E8908F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{96430118-B0B7-2DCC-0A17-02B7F7E8908F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{96430118-B0B7-2DCC-0A17-02B7F7E8908F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{96430118-B0B7-2DCC-0A17-02B7F7E8908F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2DCA5B09-2D8E-6D5E-0D0F-7D1C2B2A47F2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2DCA5B09-2D8E-6D5E-0D0F-7D1C2B2A47F2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2DCA5B09-2D8E-6D5E-0D0F-7D1C2B2A47F2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2DCA5B09-2D8E-6D5E-0D0F-7D1C2B2A47F2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A7D53B09-1144-C62E-0249-2E1D38E43F74}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A7D53B09-1144-C62E-0249-2E1D38E43F74}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A7D53B09-1144-C62E-0249-2E1D38E43F74}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A7D53B09-1144-C62E-0249-2E1D38E43F74}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+																																						GlobalSection(MonoDevelopProperties) = preSolution
+		StartupItem = Assembly-CSharp.csproj
+		Policies = $0
+		$0.TextStylePolicy = $1
+		$1.inheritsSet = null
+		$1.scope = text/x-csharp
+		$0.CSharpFormattingPolicy = $2
+		$2.inheritsSet = Mono
+		$2.inheritsScope = text/x-csharp
+		$2.scope = text/x-csharp
+		$0.TextStylePolicy = $3
+		$3.FileWidth = 120
+		$3.TabWidth = 4
+		$3.EolMarker = Unix
+		$3.inheritsSet = Mono
+		$3.inheritsScope = text/plain
+		$3.scope = text/plain
+	EndGlobalSection
+
+EndGlobal

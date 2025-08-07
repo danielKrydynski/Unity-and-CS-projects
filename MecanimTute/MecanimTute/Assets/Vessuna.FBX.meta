@@ -1,0 +1,1204 @@
+fileFormatVersion: 2
+guid: 148abcc887172ee44ab8e9db72148176
+ModelImporter:
+  serializedVersion: 15
+  fileIDToRecycleName:
+    100000: BrowInnerL
+    100002: BrowInnerR
+    100004: BrowOuterL
+    100006: BrowOuterR
+    100008: CheekL
+    100010: CheekR
+    100012: Fbx01
+    100014: fbx01
+    100016: Fbx01_Head
+    100018: Fbx01_L_Calf
+    100020: Fbx01_L_Clavicle
+    100022: Fbx01_L_Eye
+    100024: Fbx01_L_Finger0
+    100026: Fbx01_L_Finger01
+    100028: Fbx01_L_Finger02
+    100030: Fbx01_L_Finger1
+    100032: Fbx01_L_Finger11
+    100034: Fbx01_L_Finger12
+    100036: Fbx01_L_Finger2
+    100038: Fbx01_L_Finger21
+    100040: Fbx01_L_Finger22
+    100042: Fbx01_L_Finger3
+    100044: Fbx01_L_Finger31
+    100046: Fbx01_L_Finger32
+    100048: Fbx01_L_Finger4
+    100050: Fbx01_L_Finger41
+    100052: Fbx01_L_Finger42
+    100054: Fbx01_L_Foot
+    100056: Fbx01_L_Forearm
+    100058: Fbx01_L_Hand
+    100060: Fbx01_L_Thigh
+    100062: Fbx01_L_Toe0
+    100064: Fbx01_L_UpperArm
+    100066: Fbx01_Neck
+    100068: Fbx01_Pelvis
+    100070: Fbx01_R Finger0
+    100072: Fbx01_R Finger01
+    100074: Fbx01_R Finger02
+    100076: Fbx01_R_Calf
+    100078: Fbx01_R_Clavicle
+    100080: Fbx01_R_Eye
+    100082: Fbx01_R_Finger0
+    100084: Fbx01_R_Finger01
+    100086: Fbx01_R_Finger02
+    100088: Fbx01_R_Finger0Nub
+    100090: Fbx01_R_Finger1
+    100092: Fbx01_R_Finger11
+    100094: Fbx01_R_Finger12
+    100096: Fbx01_R_Finger2
+    100098: Fbx01_R_Finger21
+    100100: Fbx01_R_Finger22
+    100102: Fbx01_R_Finger3
+    100104: Fbx01_R_Finger31
+    100106: Fbx01_R_Finger32
+    100108: Fbx01_R_Finger4
+    100110: Fbx01_R_Finger41
+    100112: Fbx01_R_Finger42
+    100114: Fbx01_R_Foot
+    100116: Fbx01_R_Forearm
+    100118: Fbx01_R_Hand
+    100120: Fbx01_R_Thigh
+    100122: Fbx01_R_Toe0
+    100124: Fbx01_R_UpperArm
+    100126: Fbx01_Spine
+    100128: Fbx01_Spine1
+    100130: Fbx01_Spine2
+    100132: Fbx01_Spine3
+    100134: H_DDS_MidRes
+    100136: Jaw
+    100138: l_wig
+    100140: Lights
+    100142: LipCornerL
+    100144: LipCornerR
+    100146: LipLowerL
+    100148: LipLowerR
+    100150: LipUpperL
+    100152: LipUpperR
+    100154: LowerLidL
+    100156: LowerLidR
+    100158: m_L_eye
+    100160: m_L_gland
+    100162: m_L_trans
+    100164: m_R_eye
+    100166: m_R_gland
+    100168: m_R_trans
+    100170: m_TeethDown
+    100172: m_TeethUp
+    100174: Nostrils
+    100176: spotLight1
+    100178: spotLight2
+    100180: spotLight3
+    100182: spotLight4
+    100184: TongueF
+    100186: TongueR
+    100188: transform1
+    100190: transform2
+    100192: transform3
+    100194: UpperLidL
+    100196: UpperLidR
+    100198: //RootNode
+    400000: BrowInnerL
+    400002: BrowInnerR
+    400004: BrowOuterL
+    400006: BrowOuterR
+    400008: CheekL
+    400010: CheekR
+    400012: Fbx01
+    400014: fbx01
+    400016: Fbx01_Head
+    400018: Fbx01_L_Calf
+    400020: Fbx01_L_Clavicle
+    400022: Fbx01_L_Eye
+    400024: Fbx01_L_Finger0
+    400026: Fbx01_L_Finger01
+    400028: Fbx01_L_Finger02
+    400030: Fbx01_L_Finger1
+    400032: Fbx01_L_Finger11
+    400034: Fbx01_L_Finger12
+    400036: Fbx01_L_Finger2
+    400038: Fbx01_L_Finger21
+    400040: Fbx01_L_Finger22
+    400042: Fbx01_L_Finger3
+    400044: Fbx01_L_Finger31
+    400046: Fbx01_L_Finger32
+    400048: Fbx01_L_Finger4
+    400050: Fbx01_L_Finger41
+    400052: Fbx01_L_Finger42
+    400054: Fbx01_L_Foot
+    400056: Fbx01_L_Forearm
+    400058: Fbx01_L_Hand
+    400060: Fbx01_L_Thigh
+    400062: Fbx01_L_Toe0
+    400064: Fbx01_L_UpperArm
+    400066: Fbx01_Neck
+    400068: Fbx01_Pelvis
+    400070: Fbx01_R Finger0
+    400072: Fbx01_R Finger01
+    400074: Fbx01_R Finger02
+    400076: Fbx01_R_Calf
+    400078: Fbx01_R_Clavicle
+    400080: Fbx01_R_Eye
+    400082: Fbx01_R_Finger0
+    400084: Fbx01_R_Finger01
+    400086: Fbx01_R_Finger02
+    400088: Fbx01_R_Finger0Nub
+    400090: Fbx01_R_Finger1
+    400092: Fbx01_R_Finger11
+    400094: Fbx01_R_Finger12
+    400096: Fbx01_R_Finger2
+    400098: Fbx01_R_Finger21
+    400100: Fbx01_R_Finger22
+    400102: Fbx01_R_Finger3
+    400104: Fbx01_R_Finger31
+    400106: Fbx01_R_Finger32
+    400108: Fbx01_R_Finger4
+    400110: Fbx01_R_Finger41
+    400112: Fbx01_R_Finger42
+    400114: Fbx01_R_Foot
+    400116: Fbx01_R_Forearm
+    400118: Fbx01_R_Hand
+    400120: Fbx01_R_Thigh
+    400122: Fbx01_R_Toe0
+    400124: Fbx01_R_UpperArm
+    400126: Fbx01_Spine
+    400128: Fbx01_Spine1
+    400130: Fbx01_Spine2
+    400132: Fbx01_Spine3
+    400134: H_DDS_MidRes
+    400136: Jaw
+    400138: l_wig
+    400140: Lights
+    400142: LipCornerL
+    400144: LipCornerR
+    400146: LipLowerL
+    400148: LipLowerR
+    400150: LipUpperL
+    400152: LipUpperR
+    400154: LowerLidL
+    400156: LowerLidR
+    400158: m_L_eye
+    400160: m_L_gland
+    400162: m_L_trans
+    400164: m_R_eye
+    400166: m_R_gland
+    400168: m_R_trans
+    400170: m_TeethDown
+    400172: m_TeethUp
+    400174: Nostrils
+    400176: spotLight1
+    400178: spotLight2
+    400180: spotLight3
+    400182: spotLight4
+    400184: TongueF
+    400186: TongueR
+    400188: transform1
+    400190: transform2
+    400192: transform3
+    400194: UpperLidL
+    400196: UpperLidR
+    400198: //RootNode
+    4300000: m_TeethDown
+    4300002: m_TeethUp
+    4300004: m_L_gland
+    4300006: m_L_eye
+    4300008: m_L_trans
+    4300010: m_R_gland
+    4300012: m_R_eye
+    4300014: m_R_trans
+    4300016: H_DDS_MidRes
+    4300018: l_wig
+    7400000: Take 001
+    9500000: //RootNode
+    13700000: H_DDS_MidRes
+    13700002: l_wig
+    13700004: m_L_eye
+    13700006: m_L_gland
+    13700008: m_L_trans
+    13700010: m_R_eye
+    13700012: m_R_gland
+    13700014: m_R_trans
+    13700016: m_TeethDown
+    13700018: m_TeethUp
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    animationCompression: 1
+    animationRotationError: .5
+    animationPositionError: .5
+    animationScaleError: .5
+    animationWrapMode: 0
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: .00999999978
+    meshCompression: 0
+    addColliders: 0
+    importBlendShapes: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    weldVertices: 1
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+  tangentSpace:
+    normalSmoothAngle: 60
+    splitTangentsAcrossUV: 1
+    normalImportMode: 0
+    tangentImportMode: 1
+  importAnimation: 0
+  copyAvatar: 0
+  humanDescription:
+    human:
+    - boneName: Fbx01_Spine
+      humanName: Hips
+      limit:
+        min: {x: -40, y: -40, z: -40}
+        max: {x: 40, y: 40, z: 40}
+        value: {x: .0868349075, y: 0, z: .0434174538}
+        preQ: {x: .499999642, y: .500000298, z: -.500000298, w: -.499999642}
+        postQ: {x: -5.96046519e-08, y: -1.40070927e-06, z: .99999994, w: -.000398144184}
+        length: .108543634
+        modified: 1
+    - boneName: Fbx01_L_Thigh
+      humanName: LeftUpperLeg
+      limit:
+        min: {x: -60.0000038, y: -60.0000038, z: -90}
+        max: {x: 60.0000038, y: 60.0000038, z: 50}
+        value: {x: .33398059, y: 0, z: .166990295}
+        preQ: {x: -.951646328, y: -.307195783, z: -4.03010574e-07, w: 8.92380569e-07}
+        postQ: {x: 1.49011612e-08, y: 7.4505806e-08, z: -.99999994, w: 1.49011612e-08}
+        length: .41747573
+        modified: 1
+    - boneName: Fbx01_R_Thigh
+      humanName: RightUpperLeg
+      limit:
+        min: {x: -60.0000038, y: -60.0000038, z: -90}
+        max: {x: 60.0000038, y: 60.0000038, z: 50}
+        value: {x: .33398065, y: 0, z: .166990325}
+        preQ: {x: -.951646328, y: -.307195783, z: -4.60583493e-07, w: 9.64346668e-07}
+        postQ: {x: 7.4505806e-08, y: 1.49011612e-08, z: -1, w: 1.49011612e-08}
+        length: .41747579
+        modified: 1
+    - boneName: Fbx01_L_Calf
+      humanName: LeftLowerLeg
+      limit:
+        min: {x: -90, y: 0, z: -80}
+        max: {x: 90, y: 0, z: 80}
+        value: {x: .33398059, y: 0, z: .166990295}
+        preQ: {x: -4.56620484e-08, y: 9.16094791e-07, z: .698087573, w: -.716012359}
+        postQ: {x: -5.96046448e-08, y: 7.4505806e-08, z: 1, w: 1.49011612e-08}
+        length: .41747573
+        modified: 1
+    - boneName: Fbx01_R_Calf
+      humanName: RightLowerLeg
+      limit:
+        min: {x: -90, y: 0, z: -80}
+        max: {x: 90, y: 0, z: 80}
+        value: {x: .33398059, y: 0, z: .166990295}
+        preQ: {x: -6.84930725e-08, y: 9.71745521e-07, z: .698087633, w: -.716012359}
+        postQ: {x: -2.98023224e-08, y: 1.04308128e-07, z: 1, w: 1.49011612e-08}
+        length: .41747573
+        modified: 1
+    - boneName: Fbx01_L_Foot
+      humanName: LeftFoot
+      limit:
+        min: {x: 0, y: -30.0000019, z: -50}
+        max: {x: 0, y: 30.0000019, z: 50}
+        value: {x: .0780269429, y: 0, z: .0390134715}
+        preQ: {x: -7.4505806e-07, y: 5.96046448e-08, z: .998750269, w: .049979195}
+        postQ: {x: -7.30156898e-07, y: -0, z: 1, w: 8.94069672e-08}
+        length: .097533673
+        modified: 1
+    - boneName: Fbx01_R_Foot
+      humanName: RightFoot
+      limit:
+        min: {x: 0, y: -30.0000019, z: -50}
+        max: {x: 0, y: 30.0000019, z: 50}
+        value: {x: .0780271068, y: 0, z: .0390135534}
+        preQ: {x: -7.4505806e-07, y: 5.96046448e-08, z: .998750269, w: .049979195}
+        postQ: {x: -7.30156898e-07, y: -0, z: 1, w: 8.94069672e-08}
+        length: .0975338817
+        modified: 1
+    - boneName: Fbx01_Spine1
+      humanName: Spine
+      limit:
+        min: {x: -40, y: -40, z: -40}
+        max: {x: 40, y: 40, z: 40}
+        value: {x: .0868349075, y: 0, z: .0434174538}
+        preQ: {x: -5.96046519e-08, y: -1.40070927e-06, z: .99999994, w: -.000398144184}
+        postQ: {x: -5.96046519e-08, y: -1.40070927e-06, z: .99999994, w: -.000398144184}
+        length: .108543634
+        modified: 1
+    - boneName: Fbx01_Spine2
+      humanName: Chest
+      limit:
+        min: {x: -40, y: -40, z: -40}
+        max: {x: 40, y: 40, z: 40}
+        value: {x: .223766804, y: 0, z: .111883402}
+        preQ: {x: -2.98023224e-08, y: -1.43051147e-06, z: .99999994, w: -.000243604183}
+        postQ: {x: -2.98023224e-08, y: -1.43051147e-06, z: .99999994, w: -.000243604183}
+        length: .279708505
+        modified: 1
+    - boneName: Fbx01_Head
+      humanName: Head
+      limit:
+        min: {x: -40, y: -40, z: -40}
+        max: {x: 40, y: 40, z: 40}
+        value: {x: .111883402, y: 0, z: .0559417009}
+        preQ: {x: 7.15255737e-07, y: 1.40070915e-06, z: -.999999881, w: .000398144126}
+        postQ: {x: 6.70552254e-07, y: 1.40070915e-06, z: -1, w: -7.15255737e-07}
+        length: .139854252
+        modified: 1
+    - boneName: Fbx01_L_Clavicle
+      humanName: LeftShoulder
+      limit:
+        min: {x: 0, y: -15.000001, z: -15.000001}
+        max: {x: 0, y: 15.000001, z: 30.0000019}
+        value: {x: .0868349299, y: 0, z: .0434174649}
+        preQ: {x: -.499800801, y: -.50019908, z: -.49980095, w: .50019896}
+        postQ: {x: 1.18345383e-07, y: -.707106829, z: .707106769, w: 1.18345497e-07}
+        length: .108543664
+        modified: 1
+    - boneName: Fbx01_R_Clavicle
+      humanName: RightShoulder
+      limit:
+        min: {x: 0, y: -15.000001, z: -15.000001}
+        max: {x: 0, y: 15.000001, z: 30.0000019}
+        value: {x: .0868349299, y: 0, z: .0434174649}
+        preQ: {x: .50019908, y: -.499800801, z: -.50019896, w: -.49980095}
+        postQ: {x: 1.19342189e-07, y: -.707106829, z: .707106829, w: 1.19342417e-07}
+        length: .108543664
+        modified: 1
+    - boneName: Fbx01_L_UpperArm
+      humanName: LeftUpperArm
+      limit:
+        min: {x: -90, y: -100, z: -60.0000038}
+        max: {x: 90, y: 100, z: 100}
+        value: {x: .200388357, y: 0, z: .100194179}
+        preQ: {x: -.0641568378, y: -.644582033, z: .643222988, w: -.408242643}
+        postQ: {x: -5.39002869e-08, y: -.703377724, z: .710816324, w: -5.47902452e-08}
+        length: .25048545
+        modified: 1
+    - boneName: Fbx01_R_UpperArm
+      humanName: RightUpperArm
+      limit:
+        min: {x: -90, y: -100, z: -60.0000038}
+        max: {x: 90, y: 100, z: 100}
+        value: {x: .200388297, y: 0, z: .100194149}
+        preQ: {x: .405823857, y: -.645073354, z: .644579649, w: .0608631857}
+        postQ: {x: 3.48081812e-08, y: -.710510254, z: .703686833, w: 3.77040124e-08}
+        length: .250485361
+        modified: 1
+    - boneName: Fbx01_L_Forearm
+      humanName: LeftLowerArm
+      limit:
+        min: {x: -90, y: 0, z: -80}
+        max: {x: 90, y: 0, z: 80}
+        value: {x: .200388417, y: 0, z: .100194208}
+        preQ: {x: .00441200286, y: .00121737504, z: .740013242, w: -.672576725}
+        postQ: {x: -2.60770321e-07, y: .00494839344, z: .999987841, w: 9.31322575e-09}
+        length: .25048551
+        modified: 1
+    - boneName: Fbx01_R_Forearm
+      humanName: RightLowerArm
+      limit:
+        min: {x: -90, y: 0, z: -80}
+        max: {x: 90, y: 0, z: 80}
+        value: {x: .200388312, y: 0, z: .100194156}
+        preQ: {x: -.672084868, y: .740453839, z: .00504462188, w: .00211620773}
+        postQ: {x: -5.58793545e-09, y: .999987423, z: .00502313999, w: -7.26431608e-08}
+        length: .25048539
+        modified: 1
+    - boneName: Fbx01_L_Hand
+      humanName: LeftHand
+      limit:
+        min: {x: 0, y: -40, z: -80}
+        max: {x: 0, y: 40, z: 80}
+        value: {x: .100194208, y: 0, z: .0500971042}
+        preQ: {x: -1.88243575e-07, y: -.703521907, z: .710673571, w: -1.79534595e-07}
+        postQ: {x: -2.6053749e-07, y: -.999985158, z: .00545509113, w: -5.37195177e-09}
+        length: .125242755
+        modified: 1
+    - boneName: Fbx01_R_Hand
+      humanName: RightHand
+      limit:
+        min: {x: 0, y: -40, z: -80}
+        max: {x: 0, y: 40, z: 80}
+        value: {x: .100194156, y: 0, z: .0500970781}
+        preQ: {x: 5.58793545e-08, y: -.710631549, z: .703564465, w: 4.47034836e-08}
+        postQ: {x: 3.7252903e-09, y: -.0053952937, z: .999985456, w: 6.96018105e-08}
+        length: .125242695
+        modified: 1
+    - boneName: Fbx01_L_Eye
+      humanName: LeftEye
+      limit:
+        min: {x: 0, y: -20, z: -10}
+        max: {x: 0, y: 20, z: 15.000001}
+        value: {x: .0800000057, y: 0, z: .0400000028}
+        preQ: {x: -.707107306, y: -.707106233, z: -1.49011612e-06, w: 5.06639481e-07}
+        postQ: {x: 1.10268593e-06, y: .707106829, z: -.707106829, w: -1.04308128e-06}
+        length: .100000001
+        modified: 1
+    - boneName: Fbx01_R_Eye
+      humanName: RightEye
+      limit:
+        min: {x: 0, y: -20, z: -10}
+        max: {x: 0, y: 20, z: 15.000001}
+        value: {x: .0800000057, y: 0, z: .0400000028}
+        preQ: {x: -.707107306, y: -.707106233, z: -1.49011612e-06, w: 5.06639481e-07}
+        postQ: {x: 1.10268593e-06, y: .707106829, z: -.707106829, w: -1.04308128e-06}
+        length: .100000001
+        modified: 1
+    - boneName: Jaw
+      humanName: Jaw
+      limit:
+        min: {x: 0, y: -10, z: -10}
+        max: {x: 0, y: 10, z: 10}
+        value: {x: .0800000057, y: 0, z: .0400000028}
+        preQ: {x: -.767644167, y: -.640876293, z: -1.45443516e-06, w: 6.19619072e-07}
+        postQ: {x: -.500000834, y: -.500000834, z: .499999195, w: -.499999285}
+        length: .100000001
+        modified: 1
+    - boneName: Fbx01_L_Finger0
+      humanName: Left Thumb Proximal
+      limit:
+        min: {x: 0, y: -25, z: -20}
+        max: {x: 0, y: 25, z: 20}
+        value: {x: .0208737534, y: 0, z: .0104368767}
+        preQ: {x: -.430755496, y: -.580303848, z: .645065427, w: -.248168826}
+        postQ: {x: -2.98023224e-07, y: -.356623501, z: .934248269, w: -1.11758709e-06}
+        length: .0260921903
+        modified: 1
+    - boneName: Fbx01_L_Finger01
+      humanName: Left Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: -40}
+        max: {x: 0, y: 0, z: 35}
+        value: {x: .0208738334, y: 0, z: .0104369167}
+        preQ: {x: .0567007996, y: -.331466317, z: .916375339, w: .217189744}
+        postQ: {x: -3.27825501e-06, y: -.354597837, z: .935018897, w: -4.39584198e-07}
+        length: .0260922909
+        modified: 1
+    - boneName: Fbx01_L_Finger02
+      humanName: Left Thumb Distal
+      limit:
+        min: {x: 0, y: 0, z: -40}
+        max: {x: 0, y: 0, z: 35}
+        value: {x: .0156553742, y: 0, z: .00782768708}
+        preQ: {x: .0691795796, y: -.329088509, z: .923924506, w: .182423726}
+        postQ: {x: .0412726961, y: -.352187753, z: .928662717, w: -.108838685}
+        length: .0195692182
+        modified: 1
+    - boneName: Fbx01_L_Finger1
+      humanName: Left Index Proximal
+      limit:
+        min: {x: 0, y: -20, z: -50}
+        max: {x: 0, y: 20, z: 50}
+        value: {x: .0250485148, y: 0, z: .0125242574}
+        preQ: {x: -.285248429, y: -.954892814, z: .0271180049, w: -.0779590607}
+        postQ: {x: -2.62516551e-07, y: -.999987245, z: .00505693723, w: -9.93389193e-09}
+        length: .031310644
+        modified: 1
+    - boneName: Fbx01_L_Finger11
+      humanName: Left Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: -45}
+        max: {x: 0, y: 0, z: 45}
+        value: {x: .0250485223, y: 0, z: .0125242611}
+        preQ: {x: -.348094732, y: -.936928213, z: .0315250605, w: -.00129904354}
+        postQ: {x: -3.15159559e-06, y: -.99996829, z: .00796532072, w: -2.57965439e-07}
+        length: .0313106515
+        modified: 1
+    - boneName: Fbx01_L_Finger12
+      humanName: Left Index Distal
+      limit:
+        min: {x: 0, y: 0, z: -45}
+        max: {x: 0, y: 0, z: 45}
+        value: {x: .0187863912, y: 0, z: .00939319562}
+        preQ: {x: -.312458605, y: -.94940722, z: .0314533375, w: -.00248905784}
+        postQ: {x: .116395421, y: -.993170977, z: .00791114569, w: -.000927422603}
+        length: .0234829895
+        modified: 1
+    - boneName: Fbx01_L_Finger2
+      humanName: Left Middle Proximal
+      limit:
+        min: {x: 0, y: -7.50000048, z: -50}
+        max: {x: 0, y: 7.50000048, z: 50}
+        value: {x: .0292232614, y: 0, z: .0146116307}
+        preQ: {x: -.286075681, y: -.956989288, z: .0272850189, w: -.0398460887}
+        postQ: {x: -5.34346327e-07, y: -.999987185, z: .00505695818, w: -1.25430859e-07}
+        length: .0365290754
+        modified: 1
+    - boneName: Fbx01_L_Finger21
+      humanName: Left Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: -45}
+        max: {x: 0, y: 0, z: 45}
+        value: {x: .0292233806, y: 0, z: .0146116903}
+        preQ: {x: -.348093092, y: -.936928868, z: .0315250307, w: -.00129928417}
+        postQ: {x: -2.33948231e-06, y: -.99996829, z: .00796519779, w: -7.54553184e-08}
+        length: .0365292244
+        modified: 1
+    - boneName: Fbx01_L_Finger22
+      humanName: Left Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: -45}
+        max: {x: 0, y: 0, z: 45}
+        value: {x: .021917535, y: 0, z: .0109587675}
+        preQ: {x: -.3124578, y: -.949407518, z: .0314534493, w: -.00248886575}
+        postQ: {x: .116396233, y: -.993170917, z: .0079110451, w: -.000927226036}
+        length: .0273969173
+        modified: 1
+    - boneName: Fbx01_L_Finger3
+      humanName: Left Ring Proximal
+      limit:
+        min: {x: 0, y: -7.50000048, z: -50}
+        max: {x: 0, y: 7.50000048, z: 50}
+        value: {x: .0250485148, y: 0, z: .0125242574}
+        preQ: {x: -.286476463, y: -.956988156, z: .0274997205, w: .0367228687}
+        postQ: {x: -2.64262752e-07, y: -.999987185, z: .00505693676, w: 2.84364518e-07}
+        length: .031310644
+        modified: 1
+    - boneName: Fbx01_L_Finger31
+      humanName: Left Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: -45}
+        max: {x: 0, y: 0, z: 45}
+        value: {x: .0250485074, y: 0, z: .0125242537}
+        preQ: {x: -.348091185, y: -.936929584, z: .0315247513, w: -.00129890186}
+        postQ: {x: -5.28246164e-06, y: -.99996829, z: .00796509255, w: 1.62828655e-07}
+        length: .0313106328
+        modified: 1
+    - boneName: Fbx01_L_Finger32
+      humanName: Left Ring Distal
+      limit:
+        min: {x: 0, y: 0, z: -45}
+        max: {x: 0, y: 0, z: 45}
+        value: {x: .0187863801, y: 0, z: .00939319003}
+        preQ: {x: -.312460631, y: -.949406624, z: .0314531736, w: -.00248853653}
+        postQ: {x: .116393283, y: -.993171215, z: .0079109678, w: -.000926984474}
+        length: .0234829746
+        modified: 1
+    - boneName: Fbx01_L_Finger4
+      humanName: Left Little Proximal
+      limit:
+        min: {x: 0, y: -20, z: -50}
+        max: {x: 0, y: 20, z: 50}
+        value: {x: .020873867, y: 0, z: .0104369335}
+        preQ: {x: -.286048383, y: -.954890609, z: .0275467038, w: .0748423934}
+        postQ: {x: 1.25844963e-07, y: -.999987245, z: .00505690742, w: -1.32850488e-07}
+        length: .0260923337
+        modified: 1
+    - boneName: Fbx01_L_Finger41
+      humanName: Left Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: -45}
+        max: {x: 0, y: 0, z: 45}
+        value: {x: .0208737869, y: 0, z: .0104368934}
+        preQ: {x: -.34809041, y: -.936929882, z: .0315248519, w: -.00129933015}
+        postQ: {x: 2.06753612e-06, y: -.99996835, z: .00796497613, w: -2.15241016e-07}
+        length: .0260922331
+        modified: 1
+    - boneName: Fbx01_L_Finger42
+      humanName: Left Little Distal
+      limit:
+        min: {x: 0, y: 0, z: -45}
+        max: {x: 0, y: 0, z: 45}
+        value: {x: .0156553406, y: 0, z: .00782767031}
+        preQ: {x: -.312453628, y: -.949408889, z: .0314532295, w: -.00248903548}
+        postQ: {x: .116400599, y: -.99317044, z: .00791080855, w: -.000927338551}
+        length: .0195691753
+        modified: 1
+    - boneName: Fbx01_R_Finger0
+      humanName: Right Thumb Proximal
+      limit:
+        min: {x: 0, y: -25, z: -20}
+        max: {x: 0, y: 25, z: 20}
+        value: {x: .015744796, y: 0, z: .00787239801}
+        preQ: {x: -.286508322, y: .597588718, z: -.551714957, w: -.506370664}
+        postQ: {x: .0157312434, y: -.906078994, z: .422653019, w: .011739878}
+        length: .0196809955
+        modified: 1
+    - boneName: Fbx01_R_Finger01
+      humanName: Right Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: -40}
+        max: {x: 0, y: 0, z: 35}
+        value: {x: .0253193807, y: 0, z: .0126596903}
+        preQ: {x: .189868659, y: .898062646, z: -.387512118, w: .085250631}
+        postQ: {x: .0407090485, y: -.962057352, z: .268797338, w: .0231617093}
+        length: .0316492245
+        modified: 1
+    - boneName: Fbx01_R_Finger02
+      humanName: Right Thumb Distal
+      limit:
+        min: {x: 0, y: 0, z: -40}
+        max: {x: 0, y: 0, z: 35}
+        value: {x: .018989535, y: 0, z: .00949476752}
+        preQ: {x: .147808343, y: .957981467, z: -.244148105, w: .0285648387}
+        postQ: {x: .00488939881, y: -.940797031, z: .338866591, w: -.00681753457}
+        length: .0237369183
+        modified: 1
+    - boneName: Fbx01_R_Finger1
+      humanName: Right Index Proximal
+      limit:
+        min: {x: 0, y: -20, z: -50}
+        max: {x: 0, y: 20, z: 50}
+        value: {x: .0250486284, y: 0, z: .0125243142}
+        preQ: {x: -.0779421255, y: .0273218509, z: -.954892933, w: -.28523317}
+        postQ: {x: -5.21540642e-08, y: -.00499717752, z: .999987543, w: 5.47079253e-07}
+        length: .0313107856
+        modified: 1
+    - boneName: Fbx01_R_Finger11
+      humanName: Right Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: -45}
+        max: {x: 0, y: 0, z: 45}
+        value: {x: .0250485279, y: 0, z: .0125242639}
+        preQ: {x: -.00128243433, y: .0314646028, z: -.936931789, w: -.348090678}
+        postQ: {x: -1.2665987e-07, y: -.00790487975, z: .999968708, w: -1.75638706e-06}
+        length: .0313106589
+        modified: 1
+    - boneName: Fbx01_R_Finger12
+      humanName: Right Index Distal
+      limit:
+        min: {x: 0, y: 0, z: -45}
+        max: {x: 0, y: 0, z: 45}
+        value: {x: .018786395, y: 0, z: .00939319748}
+        preQ: {x: -.00246993592, y: .0313937962, z: -.949410677, w: -.312454253}
+        postQ: {x: .000920034945, y: -.00785115641, z: .993170917, w: -.116400309}
+        length: .0234829932
+        modified: 1
+    - boneName: Fbx01_R_Finger2
+      humanName: Right Middle Proximal
+      limit:
+        min: {x: 0, y: -7.50000048, z: -50}
+        max: {x: 0, y: 7.50000048, z: 50}
+        value: {x: .0292234011, y: 0, z: .0146117005}
+        preQ: {x: -.0398290418, y: .0273562931, z: -.956989586, w: -.286070168}
+        postQ: {x: 8.94069672e-08, y: -.00499734608, z: .999987543, w: 2.7219794e-06}
+        length: .0365292504
+        modified: 1
+    - boneName: Fbx01_R_Finger21
+      humanName: Right Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: -45}
+        max: {x: 0, y: 0, z: 45}
+        value: {x: .0292232484, y: 0, z: .0146116242}
+        preQ: {x: -.00128242362, y: .0314649567, z: -.936929941, w: -.348095566}
+        postQ: {x: 2.98023224e-08, y: -.0079052411, z: .999968708, w: -1.65688107e-07}
+        length: .0365290605
+        modified: 1
+    - boneName: Fbx01_R_Finger22
+      humanName: Right Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: -45}
+        max: {x: 0, y: 0, z: 45}
+        value: {x: .0219174363, y: 0, z: .0109587181}
+        preQ: {x: -.00247014104, y: .031394057, z: -.949410141, w: -.312455714}
+        postQ: {x: .000920213875, y: -.00785150006, z: .993171096, w: -.116398759}
+        length: .0273967944
+        modified: 1
+    - boneName: Fbx01_R_Finger3
+      humanName: Right Ring Proximal
+      limit:
+        min: {x: 0, y: -7.50000048, z: -50}
+        max: {x: 0, y: 7.50000048, z: 50}
+        value: {x: .0250485335, y: 0, z: .0125242667}
+        preQ: {x: .0367398337, y: .0273048393, z: -.95699048, w: -.286485225}
+        postQ: {x: -2.23517418e-08, y: -.00499717752, z: .999987543, w: 5.45624061e-07}
+        length: .0313106664
+        modified: 1
+    - boneName: Fbx01_R_Finger31
+      humanName: Right Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: -45}
+        max: {x: 0, y: 0, z: 45}
+        value: {x: .025048485, y: 0, z: .0125242425}
+        preQ: {x: -.00128256157, y: .0314647816, z: -.936931074, w: -.348092526}
+        postQ: {x: 4.80562449e-07, y: -.00790494401, z: .999968708, w: 3.65340384e-07}
+        length: .0313106067
+        modified: 1
+    - boneName: Fbx01_R_Finger32
+      humanName: Right Ring Distal
+      limit:
+        min: {x: 0, y: 0, z: -45}
+        max: {x: 0, y: 0, z: 45}
+        value: {x: .0187863652, y: 0, z: .00939318258}
+        preQ: {x: -.00247047003, y: .0313937403, z: -.949410021, w: -.31245628}
+        postQ: {x: .000920631108, y: -.00785115268, z: .993171215, w: -.116398238}
+        length: .023482956
+        modified: 1
+    - boneName: Fbx01_R_Finger4
+      humanName: Right Little Proximal
+      limit:
+        min: {x: 0, y: -20, z: -50}
+        max: {x: 0, y: 20, z: 50}
+        value: {x: .0208737608, y: 0, z: .0104368804}
+        preQ: {x: .0748599321, y: .0272192415, z: -.954893649, w: -.286064804}
+        postQ: {x: -1.45286322e-07, y: -.00499711884, z: .999987543, w: -2.15484761e-07}
+        length: .0260921996
+        modified: 1
+    - boneName: Fbx01_R_Finger41
+      humanName: Right Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: -45}
+        max: {x: 0, y: 0, z: 45}
+        value: {x: .0208737943, y: 0, z: .0104368972}
+        preQ: {x: -.00128249079, y: .0314649083, z: -.936930299, w: -.348094583}
+        postQ: {x: 2.60770321e-08, y: -.00790518243, z: .999968708, w: 2.26282282e-07}
+        length: .0260922424
+        modified: 1
+    - boneName: Fbx01_R_Finger42
+      humanName: Right Little Distal
+      limit:
+        min: {x: 0, y: 0, z: -45}
+        max: {x: 0, y: 0, z: 45}
+        value: {x: .0156553444, y: 0, z: .00782767218}
+        preQ: {x: -.00247011986, y: .0313940533, z: -.949410081, w: -.312456131}
+        postQ: {x: .000920202699, y: -.00785144232, z: .993171155, w: -.116398372}
+        length: .0195691809
+        modified: 1
+    skeleton:
+    - name: Vessuna
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: fbx01
+      position: {x: -.000198104375, y: .928313971, z: 6.61943694e-11}
+      rotation: {x: -.5, y: .5, z: .5, w: .5}
+      scale: {x: .99999994, y: .99999994, z: 1}
+      transformModified: 1
+    - name: Fbx01_Pelvis
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -.499999642, y: .500000358, z: .499999642, w: .500000358}
+      scale: {x: 1, y: .99999994, z: .99999994}
+      transformModified: 1
+    - name: Fbx01_Spine
+      position: {x: -.0960195139, y: -8.63857422e-05, z: 1.33290882e-07}
+      rotation: {x: -2.08047595e-06, y: 6.93675986e-07, z: -.000398158998, w: .99999994}
+      scale: {x: 1, y: .99999994, z: .99999994}
+      transformModified: 1
+    - name: Fbx01_L_Thigh
+      position: {x: .0960194394, y: .000162656826, z: .0834951475}
+      rotation: {x: -.0503768288, y: .998730302, z: 1.38720645e-06, w: 2.62049653e-08}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Fbx01_L_Calf
+      position: {x: -.41747576, y: 0, z: 0}
+      rotation: {x: 6.88387064e-14, y: 2.1189117e-14, z: .0998334438, w: .995004177}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Fbx01_L_Foot
+      position: {x: -.41747576, y: -3.57627861e-09, z: 0}
+      rotation: {x: -2.18471774e-09, y: -4.36567618e-08, z: -.0499791726, w: .998750269}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: transform2
+      position: {x: -.0960194245, y: .123572767, z: 0}
+      rotation: {x: -1.54543098e-08, y: 1.54543098e-08, z: -.707106829, w: .707106829}
+      scale: {x: .99999994, y: 1, z: .99999994}
+      transformModified: 1
+    - name: Fbx01_L_Toe0
+      position: {x: -.0125242705, y: -1.49011609e-10, z: 0}
+      rotation: {x: 1.69702734e-30, y: -9.55341462e-16, z: 1.77635705e-15, w: 1}
+      scale: {x: .99999994, y: 1, z: .99999994}
+      transformModified: 1
+    - name: Fbx01_R_Thigh
+      position: {x: .0960194394, y: .000163119956, z: -.0834951252}
+      rotation: {x: -.0503768288, y: .998730302, z: 1.38720645e-06, w: 2.62049653e-08}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Fbx01_R_Calf
+      position: {x: -.41747582, y: -9.53674295e-09, z: 0}
+      rotation: {x: 6.88387064e-14, y: 2.1189117e-14, z: .0998334438, w: .995004177}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Fbx01_R_Foot
+      position: {x: -.41747573, y: 2.98023206e-09, z: 0}
+      rotation: {x: -2.18471774e-09, y: -4.36567618e-08, z: -.0499791726, w: .998750269}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: transform1
+      position: {x: -.0960194245, y: .123572767, z: 0}
+      rotation: {x: -1.54543098e-08, y: 1.54543098e-08, z: -.707106829, w: .707106829}
+      scale: {x: .99999994, y: 1, z: .99999994}
+      transformModified: 1
+    - name: Fbx01_R_Toe0
+      position: {x: -.0125242705, y: -1.49011609e-10, z: 0}
+      rotation: {x: 1.69702734e-30, y: -9.55341462e-16, z: 1.77635705e-15, w: 1}
+      scale: {x: .99999994, y: 1, z: .99999994}
+      transformModified: 1
+    - name: Fbx01_Spine1
+      position: {x: -.10854362, y: -8.6430533e-05, z: -2.42143861e-10}
+      rotation: {x: -3.01176727e-14, y: 0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Fbx01_Spine2
+      position: {x: -.10854362, y: -8.6430533e-05, z: -2.42143861e-10}
+      rotation: {x: -3.01176727e-14, y: 0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Fbx01_Spine3
+      position: {x: -.10854362, y: -8.64304602e-05, z: -2.42143861e-10}
+      rotation: {x: -3.01176727e-14, y: 0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Fbx01_Neck
+      position: {x: -.108543701, y: -4.98638292e-05, z: -1.49011609e-10}
+      rotation: {x: -3.01176727e-14, y: 0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Fbx01_Head
+      position: {x: -.0626213029, y: 7.45058043e-11, z: 1.86264511e-11}
+      rotation: {x: -7.26559993e-14, y: -1.10427334e-09, z: .000398830569, w: .99999994}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: BrowInnerL
+      position: {x: -.15705505, y: .120740891, z: .0222491231}
+      rotation: {x: -1.16538192e-08, y: .707106888, z: .707106709, w: 9.61361025e-07}
+      scale: {x: 1, y: .99999994, z: .99999994}
+      transformModified: 1
+    - name: BrowInnerR
+      position: {x: -.157053366, y: .12074066, z: -.0222461093}
+      rotation: {x: .707106709, y: -9.73014949e-07, z: 8.84431281e-14, w: .707106948}
+      scale: {x: 1, y: .99999994, z: .99999994}
+      transformModified: 1
+    - name: BrowOuterL
+      position: {x: -.154399872, y: .106010765, z: .0522964075}
+      rotation: {x: -1.16538192e-08, y: .707106888, z: .707106709, w: 9.61361025e-07}
+      scale: {x: 1, y: .99999994, z: .99999994}
+      transformModified: 1
+    - name: BrowOuterR
+      position: {x: -.154402465, y: .106010877, z: -.0522934049}
+      rotation: {x: .707106709, y: -9.73014949e-07, z: 8.84431281e-14, w: .707106948}
+      scale: {x: 1, y: .99999994, z: .99999994}
+      transformModified: 1
+    - name: CheekL
+      position: {x: -.0984339863, y: .115928501, z: .0403721221}
+      rotation: {x: -1.16538192e-08, y: .707106888, z: .707106709, w: 9.61361025e-07}
+      scale: {x: 1, y: .99999994, z: .99999994}
+      transformModified: 1
+    - name: CheekR
+      position: {x: -.0984312445, y: .115928568, z: -.0403689742}
+      rotation: {x: .707106709, y: -9.73014949e-07, z: 8.84431281e-14, w: .707106948}
+      scale: {x: 1, y: .99999994, z: .99999994}
+      transformModified: 1
+    - name: Fbx01_L_Eye
+      position: {x: -.130512536, y: .0963441133, z: .0312928967}
+      rotation: {x: -.49999994, y: .500000775, z: .49999994, w: -.499999404}
+      scale: {x: .99999994, y: .99999994, z: 1}
+      transformModified: 1
+    - name: Fbx01_R_Eye
+      position: {x: -.130512536, y: .0963445082, z: -.0312898308}
+      rotation: {x: -.49999994, y: .500000775, z: .49999994, w: -.499999404}
+      scale: {x: .99999994, y: .99999994, z: 1}
+      transformModified: 1
+    - name: Jaw
+      position: {x: -.0832839981, y: .0365614556, z: 1.62545587e-06}
+      rotation: {x: .707106709, y: -9.73014949e-07, z: 8.84431281e-14, w: .707106948}
+      scale: {x: 1, y: .99999994, z: .99999994}
+      transformModified: 1
+    - name: LipLowerL
+      position: {x: .0222390741, y: .00937709399, z: -.0903910622}
+      rotation: {x: 4.37114522e-08, y: 1, z: -4.37113741e-08, w: -1.91068758e-15}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: LipLowerR
+      position: {x: .0222396851, y: -.0093770884, z: -.0903915316}
+      rotation: {x: 2.26787735e-14, y: -1.28913902e-27, z: -5.68434189e-14, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: TongueR
+      position: {x: .0266152956, y: 3.72529022e-11, z: -.0285166893}
+      rotation: {x: 2.26787735e-14, y: -1.28913902e-27, z: -5.68434189e-14, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: TongueF
+      position: {x: -0, y: 0, z: -.0268810019}
+      rotation: {x: 2.26787735e-14, y: -1.28913902e-27, z: -5.68434189e-14, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: LipCornerL
+      position: {x: -.0609628297, y: .11460492, z: .0264348555}
+      rotation: {x: -1.16538192e-08, y: .707106888, z: .707106709, w: 9.61361025e-07}
+      scale: {x: 1, y: .99999994, z: .99999994}
+      transformModified: 1
+    - name: LipCornerR
+      position: {x: -.0609654225, y: .114605099, z: -.0264315512}
+      rotation: {x: .707106709, y: -9.73014949e-07, z: 8.84431281e-14, w: .707106948}
+      scale: {x: 1, y: .99999994, z: .99999994}
+      transformModified: 1
+    - name: LipUpperL
+      position: {x: -.0642845109, y: .133146748, z: .00723333564}
+      rotation: {x: -1.16538192e-08, y: .707106888, z: .707106709, w: 9.61361025e-07}
+      scale: {x: 1, y: .99999994, z: .99999994}
+      transformModified: 1
+    - name: LipUpperR
+      position: {x: -.0642826855, y: .133146346, z: -.00723008066}
+      rotation: {x: .707106709, y: -9.73014949e-07, z: 8.84431281e-14, w: .707106948}
+      scale: {x: 1, y: .99999994, z: .99999994}
+      transformModified: 1
+    - name: LowerLidL
+      position: {x: -.122618556, y: .11392016, z: .0312929004}
+      rotation: {x: -1.16538192e-08, y: .707106888, z: .707106709, w: 9.61361025e-07}
+      scale: {x: 1, y: .99999994, z: .99999994}
+      transformModified: 1
+    - name: LowerLidR
+      position: {x: -.122615352, y: .113920555, z: -.0312898234}
+      rotation: {x: .707106709, y: -9.73014949e-07, z: 8.84431281e-14, w: .707106948}
+      scale: {x: 1, y: .99999994, z: .99999994}
+      transformModified: 1
+    - name: Nostrils
+      position: {x: -.0871641487, y: .122249126, z: 1.36709214e-05}
+      rotation: {x: .707106709, y: -9.73014949e-07, z: 8.84431281e-14, w: .707106948}
+      scale: {x: 1, y: .99999994, z: .99999994}
+      transformModified: 1
+    - name: UpperLidL
+      position: {x: -.136335745, y: .114762902, z: .0312928818}
+      rotation: {x: -1.16538192e-08, y: .707106888, z: .707106709, w: 9.61361025e-07}
+      scale: {x: 1, y: .99999994, z: .99999994}
+      transformModified: 1
+    - name: UpperLidR
+      position: {x: -.136332542, y: .114762902, z: -.031289842}
+      rotation: {x: .707106709, y: -9.73014949e-07, z: 8.84431281e-14, w: .707106948}
+      scale: {x: 1, y: .99999994, z: .99999994}
+      transformModified: 1
+    - name: Fbx01_L_Clavicle
+      position: {x: -0, y: 4.97826913e-05, z: .0292232987}
+      rotation: {x: .707106769, y: .000281540968, z: -.707106769, w: .000281540968}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Fbx01_L_UpperArm
+      position: {x: -.108543664, y: 9.09494681e-15, z: 0}
+      rotation: {x: .00526241912, y: -.00258433004, z: -.000979300821, w: .999982357}
+      scale: {x: .99999994, y: .99999994, z: 1}
+      transformModified: 1
+    - name: Fbx01_L_Forearm
+      position: {x: -.25048542, y: 0, z: 0}
+      rotation: {x: -.000158596027, y: .00158086035, z: .0396132097, w: .999213874}
+      scale: {x: 1.00000012, y: 1.00000012, z: 1}
+      transformModified: 1
+    - name: Fbx01_L_Hand
+      position: {x: -.25048545, y: 0, z: -1.52587887e-07}
+      rotation: {x: -.706825256, y: 3.32239969e-09, z: -2.99564284e-09, w: .707388282}
+      scale: {x: 1, y: 1.00000012, z: 1.00000012}
+      transformModified: 1
+    - name: Fbx01_L_Finger0
+      position: {x: -.0730582401, y: -4.13513189e-05, z: -.0521844514}
+      rotation: {x: .384086609, y: -.345533103, z: .131995499, w: .845967829}
+      scale: {x: 1.00000012, y: 1, z: 1}
+      transformModified: 1
+    - name: Fbx01_L_Finger01
+      position: {x: -.0260921847, y: -7.62939436e-08, z: 0}
+      rotation: {x: -2.20641454e-07, y: 1.45913958e-07, z: -.0377694592, w: .999286473}
+      scale: {x: 1, y: .99999994, z: 1}
+      transformModified: 1
+    - name: Fbx01_L_Finger02
+      position: {x: -.0260922611, y: 0, z: -1.52587887e-07}
+      rotation: {x: 0, y: 0, z: -.116402201, w: .99320215}
+      scale: {x: 1, y: .99999994, z: 1}
+      transformModified: 1
+    - name: Fbx01_L_Finger1
+      position: {x: -.104368895, y: -2.48718261e-05, z: -.0313106813}
+      rotation: {x: -.000398159522, y: -2.30647834e-09, z: -9.18346345e-13, w: .99999994}
+      scale: {x: 1, y: 1, z: 1.00000012}
+      transformModified: 1
+    - name: Fbx01_L_Finger11
+      position: {x: -.0313106515, y: 0, z: 0}
+      rotation: {x: -6.9589511e-08, y: 2.84903933e-07, z: -.0377700143, w: .999286532}
+      scale: {x: 1.00000012, y: 1, z: 1}
+      transformModified: 1
+    - name: Fbx01_L_Finger12
+      position: {x: -.0313106515, y: 1.52587887e-07, z: -1.90734859e-08}
+      rotation: {x: 2.07208406e-09, y: -1.03230882e-08, z: -.116402239, w: .99320215}
+      scale: {x: .99999994, y: 1, z: .99999994}
+      transformModified: 1
+    - name: Fbx01_L_Finger2
+      position: {x: -.10436897, y: -8.08715777e-06, z: -.0104368879}
+      rotation: {x: -.000398159522, y: -2.30647834e-09, z: -9.18346345e-13, w: .99999994}
+      scale: {x: 1, y: 1, z: 1.00000012}
+      transformModified: 1
+    - name: Fbx01_L_Finger21
+      position: {x: -.0365290828, y: 0, z: -9.53674295e-09}
+      rotation: {x: -7.30453991e-08, y: -1.45832004e-07, z: -.037769042, w: .999286532}
+      scale: {x: 1.00000012, y: 1, z: 1}
+      transformModified: 1
+    - name: Fbx01_L_Finger22
+      position: {x: -.0365291983, y: 1.52587887e-07, z: -9.53674295e-09}
+      rotation: {x: 2.07208406e-09, y: -1.03230882e-08, z: -.116402239, w: .99320215}
+      scale: {x: .99999994, y: 1, z: .99999994}
+      transformModified: 1
+    - name: Fbx01_L_Finger3
+      position: {x: -.10436897, y: 8.39233417e-06, z: .0104368879}
+      rotation: {x: -.000398159522, y: -2.30647834e-09, z: -9.18346345e-13, w: .99999994}
+      scale: {x: 1, y: 1, z: 1.00000012}
+      transformModified: 1
+    - name: Fbx01_L_Finger31
+      position: {x: -.0313106515, y: 0, z: 1.90734859e-08}
+      rotation: {x: -1.60684799e-08, y: 6.66653079e-08, z: -.0377640836, w: .999286652}
+      scale: {x: 1.00000012, y: 1, z: 1}
+      transformModified: 1
+    - name: Fbx01_L_Finger32
+      position: {x: -.0313106515, y: 3.05175774e-07, z: 9.53674295e-09}
+      rotation: {x: 2.07208406e-09, y: -1.03230882e-08, z: -.116402239, w: .99320215}
+      scale: {x: .99999994, y: 1, z: .99999994}
+      transformModified: 1
+    - name: Fbx01_L_Finger4
+      position: {x: -.104368821, y: 2.50244138e-05, z: .0313106626}
+      rotation: {x: -.000398159522, y: -2.30647834e-09, z: -9.18346345e-13, w: .99999994}
+      scale: {x: 1, y: 1, z: 1.00000012}
+      transformModified: 1
+    - name: Fbx01_L_Finger41
+      position: {x: -.0260923002, y: 0, z: -9.53674295e-09}
+      rotation: {x: -7.49859126e-08, y: -5.91389124e-08, z: -.037770614, w: .999286473}
+      scale: {x: 1.00000012, y: 1, z: 1}
+      transformModified: 1
+    - name: Fbx01_L_Finger42
+      position: {x: -.0260922238, y: -1.52587887e-07, z: -9.53674295e-09}
+      rotation: {x: 2.07208406e-09, y: -1.03230882e-08, z: -.116402239, w: .99320215}
+      scale: {x: .99999994, y: 1, z: .99999994}
+      transformModified: 1
+    - name: Fbx01_R_Clavicle
+      position: {x: -0, y: 4.99448179e-05, z: -.0292232987}
+      rotation: {x: .707106769, y: .000281540968, z: .707106769, w: -.000281540968}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Fbx01_R_UpperArm
+      position: {x: -.108543664, y: -9.09494681e-15, z: 0}
+      rotation: {x: -.0048242691, y: -.0018536268, z: -.000322335196, w: .999986589}
+      scale: {x: .99999994, y: 1, z: 1.00000012}
+      transformModified: 1
+    - name: Fbx01_R_Forearm
+      position: {x: -.25048542, y: 1.19209287e-09, z: 0}
+      rotation: {x: -.000113914517, y: .00113559968, z: .0389561243, w: .999240339}
+      scale: {x: 1, y: .99999994, z: 1}
+      transformModified: 1
+    - name: Fbx01_R_Hand
+      position: {x: -.25048542, y: 0, z: 0}
+      rotation: {x: .706825256, y: 4.01590805e-09, z: 4.01910683e-09, w: .707388282}
+      scale: {x: 1, y: 1.00000012, z: 1.00000012}
+      transformModified: 1
+    - name: Fbx01_R Finger0
+      position: {x: -.0730581656, y: -4.16564944e-05, z: .0521844663}
+      rotation: {x: -.448541909, y: .133177355, z: -.0677904785, w: .881180167}
+      scale: {x: 1.00000024, y: 1, z: 1}
+      transformModified: 1
+    - name: Fbx01_R Finger01
+      position: {x: -.0260922611, y: 0, z: 0}
+      rotation: {x: -2.95997289e-08, y: 3.46905593e-09, z: -.116402201, w: .99320215}
+      scale: {x: 1, y: 1, z: 1.00000012}
+      transformModified: 1
+    - name: Fbx01_R Finger02
+      position: {x: -.0260923374, y: 1.52587887e-07, z: 0}
+      rotation: {x: -1.73452841e-09, y: -1.47998644e-08, z: -.116402239, w: .99320215}
+      scale: {x: 1.00000012, y: 1, z: 1}
+      transformModified: 1
+    - name: Fbx01_R_Finger0
+      position: {x: -.0285604093, y: .026100615, z: .0302315094}
+      rotation: {x: -.329397917, y: .427752793, z: .100552246, w: .835711658}
+      scale: {x: 1.00000024, y: 1.00000024, z: 1.00000024}
+      transformModified: 1
+    - name: Fbx01_R_Finger01
+      position: {x: -.0196658317, y: -.000365753163, z: .000680389407}
+      rotation: {x: -.159146219, y: -.0450940542, z: -.0394049138, w: .985437155}
+      scale: {x: 1, y: .999999821, z: .999999881}
+      transformModified: 1
+    - name: Fbx01_R_Finger02
+      position: {x: -.0315103531, y: -.00208498002, z: .00210311892}
+      rotation: {x: .0727346092, y: .0408300534, z: .0239138175, w: .996228278}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Fbx01_R_Finger0Nub
+      position: {x: -.0291208252, y: -.00126075745, z: .00180892937}
+      rotation: {x: -.430569708, y: -.560900807, z: .706532717, w: .0284875929}
+      scale: {x: 1, y: .999999881, z: .999999881}
+      transformModified: 1
+    - name: Fbx01_R_Finger1
+      position: {x: -.104368895, y: -2.50244138e-05, z: .0313106738}
+      rotation: {x: .000398158561, y: 6.49563292e-09, z: 5.56213652e-11, w: .99999994}
+      scale: {x: 1.00000012, y: 1.00000012, z: 1.00000012}
+      transformModified: 1
+    - name: Fbx01_R_Finger11
+      position: {x: -.0313108042, y: 0, z: -4.76837148e-09}
+      rotation: {x: -6.64231052e-08, y: 4.46700312e-08, z: -.0377701297, w: .999286473}
+      scale: {x: 1, y: 1, z: 1.00000012}
+      transformModified: 1
+    - name: Fbx01_R_Finger12
+      position: {x: -.0313106515, y: -1.52587887e-07, z: -4.76837148e-09}
+      rotation: {x: -3.79428017e-10, y: -3.23747029e-09, z: -.116402216, w: .99320215}
+      scale: {x: 1.00000012, y: 1.00000012, z: 1}
+      transformModified: 1
+    - name: Fbx01_R_Finger2
+      position: {x: -.10436897, y: -8.39233417e-06, z: .0104368879}
+      rotation: {x: .000398158561, y: 6.49563292e-09, z: 5.56213652e-11, w: .99999994}
+      scale: {x: 1.00000012, y: 1.00000012, z: 1.00000012}
+      transformModified: 1
+    - name: Fbx01_R_Finger21
+      position: {x: -.0365292355, y: 1.52587887e-07, z: 9.53674295e-09}
+      rotation: {x: -3.41244046e-08, y: -8.65260787e-08, z: -.0377737656, w: .999286294}
+      scale: {x: 1, y: 1, z: 1.00000012}
+      transformModified: 1
+    - name: Fbx01_R_Finger22
+      position: {x: -.0365290828, y: 0, z: 0}
+      rotation: {x: -3.79428017e-10, y: -3.23747029e-09, z: -.116402216, w: .99320215}
+      scale: {x: 1.00000012, y: 1.00000012, z: 1}
+      transformModified: 1
+    - name: Fbx01_R_Finger3
+      position: {x: -.104368895, y: 8.23974551e-06, z: -.0104368683}
+      rotation: {x: .000398158561, y: 6.49563292e-09, z: 5.56213652e-11, w: .99999994}
+      scale: {x: 1.00000012, y: 1.00000012, z: 1.00000012}
+      transformModified: 1
+    - name: Fbx01_R_Finger31
+      position: {x: -.0313106515, y: 0, z: 0}
+      rotation: {x: 1.23515143e-09, y: -4.2512653e-07, z: -.0377699845, w: .999286473}
+      scale: {x: 1, y: 1, z: 1.00000012}
+      transformModified: 1
+    - name: Fbx01_R_Finger32
+      position: {x: -.0313106142, y: 0, z: 2.86102289e-08}
+      rotation: {x: -3.79428017e-10, y: -3.23747029e-09, z: -.116402216, w: .99320215}
+      scale: {x: 1.00000012, y: 1.00000012, z: 1}
+      transformModified: 1
+    - name: Fbx01_R_Finger4
+      position: {x: -.10436897, y: 2.47192384e-05, z: -.0313106738}
+      rotation: {x: .000398158561, y: 6.49563292e-09, z: 5.56213652e-11, w: .99999994}
+      scale: {x: 1.00000012, y: 1.00000012, z: 1.00000012}
+      transformModified: 1
+    - name: Fbx01_R_Finger41
+      position: {x: -.0260922238, y: 0, z: -9.53674295e-09}
+      rotation: {x: -5.43626903e-08, y: -1.79864301e-08, z: -.0377723053, w: .999286354}
+      scale: {x: 1, y: 1, z: 1.00000012}
+      transformModified: 1
+    - name: Fbx01_R_Finger42
+      position: {x: -.0260922611, y: 0, z: 0}
+      rotation: {x: -3.79428017e-10, y: -3.23747029e-09, z: -.116402216, w: .99320215}
+      scale: {x: 1.00000012, y: 1.00000012, z: 1}
+      transformModified: 1
+    handles: []
+    armTwist: .5
+    foreArmTwist: .5
+    upperLegTwist: .5
+    legTwist: .5
+    armStretch: .0500000007
+    legStretch: .0500000007
+    feetSpacing: 0
+    rootMotionBoneName: 
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  additionalBone: 1
+  animationType: 3
+  userData: 

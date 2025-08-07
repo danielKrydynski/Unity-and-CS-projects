@@ -1,0 +1,6 @@
+C:\Users\jim555\Documents\Visual Studio 2010\Projects\Platformer3\Platformer3\SharedContent\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Users\jim555\Documents\Visual Studio 2010\Projects\Platformer3b\Platformer3\SharedContent\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Users\dfk318\Desktop\Platformer3b\Platformer3b\Platformer3\SharedContent\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Users\dfk318\Desktop\Platformer3b\Platformer3\SharedContent\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Users\rmr314\Desktop\platform 200.0\Platformer3\SharedContent\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Users\dan\Desktop\platformer200.0\Platformer3\SharedContent\obj\x86\Debug\ResolveAssemblyReference.cache

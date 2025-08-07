@@ -1,0 +1,895 @@
+fileFormatVersion: 2
+guid: b5c72082a73b48a48b7fdd793e607607
+ModelImporter:
+  serializedVersion: 15
+  fileIDToRecycleName:
+    100000: Root
+    100002: Right_Upper_Arm_Joint_01
+    100004: Left_Index_Finger_Joint_01c
+    100006: Left_Middle_Finger_Joint_01a
+    100008: Left_Index_Finger_Joint_01a
+    100010: Right_Toe_Joint_01
+    100012: Left_Ankle_Joint_01
+    100014: Right_Wrist_Joint_01
+    100016: Left_Ring_Finger_Joint_01a
+    100018: Right_Ankle_Joint_01
+    100020: Left_Middle_Finger_Joint_01b
+    100022: Right_Forearm_Joint_01
+    100024: Left_Thigh_Joint_01
+    100026: Right_Shoulder_Joint_01
+    100028: Right_Middle_Finger_Joint_01b
+    100030: Right_Index_Finger_Joint_01b
+    100032: Right_Middle_Finger_Joint_01a
+    100034: Right_Ring_Finger_Joint_01b
+    100036: Left_Wrist_Joint_01
+    100038: Left_Ring_Finger_Joint_01b
+    100040: Left_Knee_Joint_01
+    100042: Left_Upper_Arm_Joint_01
+    100044: Left_Forearm_Joint_01
+    100046: Right_Thumb_Joint_01b
+    100048: Left_Shoulder_Joint_01
+    100050: Right_Index_Finger_Joint_01c
+    100052: Left_Thumb_Joint_01b
+    100054: Right_Index_Finger_Joint_01a
+    100056: Right_Knee_Joint_01
+    100058: Left_Index_Finger_Joint_01b
+    100060: Left_Ring_Finger_Joint_01c
+    100062: Left_Thumb_Joint_01a
+    100064: Right_Ring_Finger_Joint_01c
+    100066: Right_Ring_Finger_Joint_01a
+    100068: Right_Pinky_Finger_Joint_01a
+    100070: Ribs
+    100072: Right_Middle_Finger_Joint_01c
+    100074: Right_Pinky_Finger_Joint_01c
+    100076: Left_Toe_Joint_01
+    100078: Left_Pinky_Finger_Joint_01b
+    100080: Left_Pinky_Finger_Joint_01c
+    100082: Left_Middle_Finger_Joint_01c
+    100084: Head
+    100086: Hip
+    100088: Right_Thigh_Joint_01
+    100090: //RootNode
+    100092: Neck
+    100094: Right_Thumb_Joint_01a
+    100096: Robot2
+    100098: Left_Pinky_Finger_Joint_01a
+    100100: Right_Pinky_Finger_Joint_01b
+    400000: Root
+    400002: Right_Upper_Arm_Joint_01
+    400004: Left_Index_Finger_Joint_01c
+    400006: Left_Middle_Finger_Joint_01a
+    400008: Left_Index_Finger_Joint_01a
+    400010: Right_Toe_Joint_01
+    400012: Left_Ankle_Joint_01
+    400014: Right_Wrist_Joint_01
+    400016: Left_Ring_Finger_Joint_01a
+    400018: Right_Ankle_Joint_01
+    400020: Left_Middle_Finger_Joint_01b
+    400022: Right_Forearm_Joint_01
+    400024: Left_Thigh_Joint_01
+    400026: Right_Shoulder_Joint_01
+    400028: Right_Middle_Finger_Joint_01b
+    400030: Right_Index_Finger_Joint_01b
+    400032: Right_Middle_Finger_Joint_01a
+    400034: Right_Ring_Finger_Joint_01b
+    400036: Left_Wrist_Joint_01
+    400038: Left_Ring_Finger_Joint_01b
+    400040: Left_Knee_Joint_01
+    400042: Left_Upper_Arm_Joint_01
+    400044: Left_Forearm_Joint_01
+    400046: Right_Thumb_Joint_01b
+    400048: Left_Shoulder_Joint_01
+    400050: Right_Index_Finger_Joint_01c
+    400052: Left_Thumb_Joint_01b
+    400054: Right_Index_Finger_Joint_01a
+    400056: Right_Knee_Joint_01
+    400058: Left_Index_Finger_Joint_01b
+    400060: Left_Ring_Finger_Joint_01c
+    400062: Left_Thumb_Joint_01a
+    400064: Right_Ring_Finger_Joint_01c
+    400066: Right_Ring_Finger_Joint_01a
+    400068: Right_Pinky_Finger_Joint_01a
+    400070: Ribs
+    400072: Right_Middle_Finger_Joint_01c
+    400074: Right_Pinky_Finger_Joint_01c
+    400076: Left_Toe_Joint_01
+    400078: Left_Pinky_Finger_Joint_01b
+    400080: Left_Pinky_Finger_Joint_01c
+    400082: Left_Middle_Finger_Joint_01c
+    400084: Head
+    400086: Hip
+    400088: Right_Thigh_Joint_01
+    400090: //RootNode
+    400092: Neck
+    400094: Right_Thumb_Joint_01a
+    400096: Robot2
+    400098: Left_Pinky_Finger_Joint_01a
+    400100: Right_Pinky_Finger_Joint_01b
+    2300000: Robot2
+    3300000: Robot2
+    4300000: Robot2
+    9500000: //RootNode
+    11100000: //RootNode
+    13700000: Robot2
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+  animations:
+    legacyGenerateAnimations: 0
+    bakeSimulation: 0
+    animationCompression: 1
+    animationRotationError: .5
+    animationPositionError: .5
+    animationScaleError: .5
+    animationWrapMode: 0
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: .00999999978
+    meshCompression: 0
+    addColliders: 0
+    importBlendShapes: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    weldVertices: 1
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+  tangentSpace:
+    normalSmoothAngle: 60
+    splitTangentsAcrossUV: 1
+    normalImportMode: 0
+    tangentImportMode: 1
+  importAnimation: 0
+  copyAvatar: 0
+  humanDescription:
+    human:
+    - boneName: Root
+      humanName: Hips
+      limit:
+        min: {x: -40, y: -40, z: -40}
+        max: {x: 40, y: 40, z: 40}
+        value: {x: .064198114, y: 0, z: .032099057}
+        preQ: {x: -.523828864, y: -.474977195, z: .523828983, w: .474977136}
+        postQ: {x: 8.9406953e-08, y: 2.98023188e-08, z: .99999249, w: .00387343718}
+        length: .0802476406
+        modified: 1
+    - boneName: Left_Thigh_Joint_01
+      humanName: LeftUpperLeg
+      limit:
+        min: {x: -60.0000038, y: -60.0000038, z: -90}
+        max: {x: 60.0000038, y: 60.0000038, z: 50}
+        value: {x: .303076833, y: 0, z: .151538417}
+        preQ: {x: .0954229832, y: -.0165537167, z: -.980652511, w: -.170121118}
+        postQ: {x: .00267291092, y: -.995295584, z: .000260055094, w: .0968478769}
+        length: .37884602
+        modified: 1
+    - boneName: Right_Thigh_Joint_01
+      humanName: RightUpperLeg
+      limit:
+        min: {x: -60.0000038, y: -60.0000038, z: -90}
+        max: {x: 60.0000038, y: 60.0000038, z: 50}
+        value: {x: .303077072, y: 0, z: .151538536}
+        preQ: {x: -.0954231322, y: .0165538024, z: -.980652452, w: -.170121148}
+        postQ: {x: .000260144472, y: .096848011, z: .0026730001, w: -.995295525}
+        length: .378846318
+        modified: 1
+    - boneName: Left_Knee_Joint_01
+      humanName: LeftLowerLeg
+      limit:
+        min: {x: -90, y: 0, z: -80}
+        max: {x: 90, y: 0, z: 80}
+        value: {x: .34724018, y: 0, z: .17362009}
+        preQ: {x: -.628217041, y: -.778038144, z: -8.98971493e-08, w: 9.13240896e-08}
+        postQ: {x: -0, y: -1, z: -2.98023188e-08, w: 1.19209275e-07}
+        length: .434050202
+        modified: 1
+    - boneName: Right_Knee_Joint_01
+      humanName: RightLowerLeg
+      limit:
+        min: {x: -90, y: 0, z: -80}
+        max: {x: 90, y: 0, z: 80}
+        value: {x: .347239852, y: 0, z: .173619926}
+        preQ: {x: -4.56620448e-08, y: 5.06563325e-08, z: -.628217161, w: -.778038025}
+        postQ: {x: -1.49011594e-08, y: 7.45057989e-08, z: -1.04308114e-07, w: -1}
+        length: .434049815
+        modified: 1
+    - boneName: Left_Ankle_Joint_01
+      humanName: LeftFoot
+      limit:
+        min: {x: 0, y: -30.0000019, z: -50}
+        max: {x: 0, y: 30.0000019, z: 50}
+        value: {x: .0907166526, y: 0, z: .0453583263}
+        preQ: {x: .0589210391, y: -.998262644, z: -0, w: 0}
+        postQ: {x: -0, y: -0, z: .896872759, w: -.442288697}
+        length: .11339581
+        modified: 1
+    - boneName: Right_Ankle_Joint_01
+      humanName: RightFoot
+      limit:
+        min: {x: 0, y: -30.0000019, z: -50}
+        max: {x: 0, y: 30.0000019, z: 50}
+        value: {x: .0907168165, y: 0, z: .0453584082}
+        preQ: {x: -0, y: -0, z: .0589210391, w: -.998262703}
+        postQ: {x: -0, y: -0, z: -.442288697, w: -.896872818}
+        length: .113396019
+        modified: 1
+    - boneName: Ribs
+      humanName: Spine
+      limit:
+        min: {x: -40, y: -40, z: -40}
+        max: {x: 40, y: 40, z: 40}
+        value: {x: .316319525, y: 0, z: .158159763}
+        preQ: {x: 1.04308128e-07, y: 2.98023224e-08, z: -.999956012, w: -.00937533379}
+        postQ: {x: 8.94069814e-08, y: 1.4901163e-08, z: -1, w: 1.4901163e-08}
+        length: .395399392
+        modified: 1
+    - boneName: Neck
+      humanName: Neck
+      limit:
+        min: {x: -40, y: -40, z: -40}
+        max: {x: 40, y: 40, z: 40}
+        value: {x: .0636744797, y: 0, z: .0318372399}
+        preQ: {x: -0, y: -0, z: .988499582, w: .1512236}
+        postQ: {x: 2.98023188e-08, y: -0, z: 1, w: 0}
+        length: .0795930997
+        modified: 1
+    - boneName: Head
+      humanName: Head
+      limit:
+        min: {x: -40, y: -40, z: -40}
+        max: {x: 40, y: 40, z: 40}
+        value: {x: .0636744797, y: 0, z: .0318372399}
+        preQ: {x: -0, y: -0, z: .994126558, w: -.108224407}
+        postQ: {x: -0, y: -0, z: .994126558, w: -.108224407}
+        length: .0795930997
+        modified: 1
+    - boneName: Left_Shoulder_Joint_01
+      humanName: LeftShoulder
+      limit:
+        min: {x: 0, y: -15.000001, z: -15.000001}
+        max: {x: 0, y: 15.000001, z: 30.0000019}
+        value: {x: .0508682244, y: 0, z: .0254341122}
+        preQ: {x: .447834492, y: .410582304, z: .585456371, w: -.536756337}
+        postQ: {x: 1.49011594e-08, y: -3.93456467e-09, z: 1, w: -2.95414537e-08}
+        length: .0635852814
+        modified: 1
+    - boneName: Right_Shoulder_Joint_01
+      humanName: RightShoulder
+      limit:
+        min: {x: 0, y: -15.000001, z: -15.000001}
+        max: {x: 0, y: 15.000001, z: 30.0000019}
+        value: {x: .0508684777, y: 0, z: .0254342388}
+        preQ: {x: -.536756217, y: .585456192, z: .410582483, w: .447834671}
+        postQ: {x: -.99999994, y: -1.47707278e-08, z: 3.57627869e-07, w: 1.96727767e-09}
+        length: .0635855943
+        modified: 1
+    - boneName: Left_Upper_Arm_Joint_01
+      humanName: LeftUpperArm
+      limit:
+        min: {x: -90, y: -100, z: -60.0000038}
+        max: {x: 90, y: 100, z: 100}
+        value: {x: .192782164, y: 0, z: .0963910818}
+        preQ: {x: .354693264, y: -.0543508604, z: .86638552, w: -.347296327}
+        postQ: {x: .00249711843, y: .069387652, z: .994875491, w: .0734979808}
+        length: .240977705
+        modified: 1
+    - boneName: Right_Upper_Arm_Joint_01
+      humanName: RightUpperArm
+      limit:
+        min: {x: -90, y: -100, z: -60.0000038}
+        max: {x: 90, y: 100, z: 100}
+        value: {x: .192784056, y: 0, z: .096392028}
+        preQ: {x: -.86638546, y: -.347296357, z: .354693413, w: .0543508232}
+        postQ: {x: -.997511089, y: -.00901852548, z: .0257934816, w: .0650001988}
+        length: .240980074
+        modified: 1
+    - boneName: Left_Forearm_Joint_01
+      humanName: LeftLowerArm
+      limit:
+        min: {x: -90, y: 0, z: -80}
+        max: {x: 90, y: 0, z: 80}
+        value: {x: .246206388, y: 0, z: .123103194}
+        preQ: {x: .543181002, y: .505753517, z: .540128887, w: -.396772593}
+        postQ: {x: -.298402727, y: .678974271, z: .571346641, w: -.351443797}
+        length: .307757974
+        modified: 1
+    - boneName: Right_Forearm_Joint_01
+      humanName: RightLowerArm
+      limit:
+        min: {x: -90, y: 0, z: -80}
+        max: {x: 90, y: 0, z: 80}
+        value: {x: .246206835, y: 0, z: .123103417}
+        preQ: {x: -.559739888, y: -.518504143, z: .452038795, w: -.462066591}
+        postQ: {x: .0480923876, y: .00888493937, z: .054467842, w: -.997317076}
+        length: .30775854
+        modified: 1
+    - boneName: Left_Wrist_Joint_01
+      humanName: LeftHand
+      limit:
+        min: {x: 0, y: -40, z: -80}
+        max: {x: 0, y: 40, z: 80}
+        value: {x: .123103194, y: 0, z: .061551597}
+        preQ: {x: .0370390043, y: .077002123, z: .884032726, w: -.459548742}
+        postQ: {x: .060030859, y: .0523982383, z: .996817946, w: .00216282276}
+        length: .153878987
+        modified: 1
+    - boneName: Right_Wrist_Joint_01
+      humanName: RightHand
+      limit:
+        min: {x: 0, y: -40, z: -80}
+        max: {x: 0, y: 40, z: 80}
+        value: {x: .123103417, y: 0, z: .0615517087}
+        preQ: {x: -.670452178, y: .0447644293, z: .0322774649, w: -.73989743}
+        postQ: {x: -.996171713, y: .0115265148, z: .0695182905, w: -.05173181}
+        length: .15387927
+        modified: 1
+    - boneName: Left_Toe_Joint_01
+      humanName: LeftToes
+      limit:
+        min: {x: 0, y: 0, z: -50}
+        max: {x: 0, y: 0, z: 50}
+        value: {x: .0551487766, y: 0, z: .0275743883}
+        preQ: {x: -0, y: -0, z: -.94693011, w: -.321439505}
+        postQ: {x: -.707106829, y: -8.42936956e-08, z: -.707106829, w: -8.42936956e-08}
+        length: .068935968
+        modified: 1
+    - boneName: Right_Toe_Joint_01
+      humanName: RightToes
+      limit:
+        min: {x: 0, y: 0, z: -50}
+        max: {x: 0, y: 0, z: 50}
+        value: {x: .0551488176, y: 0, z: .0275744088}
+        preQ: {x: -0, y: -0, z: -.321439505, w: .94693011}
+        postQ: {x: -1.69890999e-08, y: -0, z: -1.10784796e-07, w: 1}
+        length: .0689360201
+        modified: 1
+    - boneName: Left_Thumb_Joint_01a
+      humanName: Left Thumb Proximal
+      limit:
+        min: {x: 0, y: -25, z: -20}
+        max: {x: 0, y: 25, z: 20}
+        value: {x: .0231403615, y: 0, z: .0115701808}
+        preQ: {x: .289064229, y: .654450357, z: .559254587, w: -.418772995}
+        postQ: {x: -.0401203856, y: .948472261, z: .312818766, w: .0305785537}
+        length: .0289254524
+        modified: 1
+    - boneName: Left_Thumb_Joint_01b
+      humanName: Left Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: -40}
+        max: {x: 0, y: 0, z: 35}
+        value: {x: .0173552725, y: 0, z: .00867763627}
+        preQ: {x: -.224960059, y: .924660444, z: .293266892, w: .0916004926}
+        postQ: {x: .175347686, y: .664248526, z: .668657482, w: -.284471661}
+        length: .0216940902
+        modified: 1
+    - boneName: Left_Index_Finger_Joint_01a
+      humanName: Left Index Proximal
+      limit:
+        min: {x: 0, y: -20, z: -50}
+        max: {x: 0, y: 20, z: 50}
+        value: {x: .0324271433, y: 0, z: .0162135717}
+        preQ: {x: .0984488651, y: .0318545401, z: .956248522, w: -.273645282}
+        postQ: {x: 2.7474016e-08, y: .0631703809, z: .998002768, w: -7.11707798e-07}
+        length: .0405339263
+        modified: 1
+    - boneName: Left_Index_Finger_Joint_01b
+      humanName: Left Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: -45}
+        max: {x: 0, y: 0, z: 45}
+        value: {x: .0183561202, y: 0, z: .00917806011}
+        preQ: {x: .0195538364, y: .0431662463, z: .945225239, w: -.322960466}
+        postQ: {x: 6.4377673e-08, y: .0633074492, z: .997994006, w: -8.25007191e-07}
+        length: .0229451507
+        modified: 1
+    - boneName: Left_Index_Finger_Joint_01c
+      humanName: Left Index Distal
+      limit:
+        min: {x: 0, y: 0, z: -45}
+        max: {x: 0, y: 0, z: 45}
+        value: {x: .0137670906, y: 0, z: .00688354531}
+        preQ: {x: .0198120885, y: .0437719561, z: .94876045, w: -.31232214}
+        postQ: {x: -.00119686755, y: .0522925369, z: .998369575, w: -.0228525177}
+        length: .017208863
+        modified: 1
+    - boneName: Left_Middle_Finger_Joint_01a
+      humanName: Left Middle Proximal
+      limit:
+        min: {x: 0, y: -7.50000048, z: -50}
+        max: {x: 0, y: 7.50000048, z: 50}
+        value: {x: .0352422632, y: 0, z: .0176211316}
+        preQ: {x: .0602251887, y: .0329459459, z: .958627403, w: -.276262343}
+        postQ: {x: 1.3562385e-08, y: .0631850362, z: .998001754, w: -2.97256975e-07}
+        length: .0440528281
+        modified: 1
+    - boneName: Left_Middle_Finger_Joint_01b
+      humanName: Left Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: -45}
+        max: {x: 0, y: 0, z: 45}
+        value: {x: .0199467223, y: 0, z: .00997336116}
+        preQ: {x: .0195744205, y: .0431149825, z: .945518315, w: -.322107315}
+        postQ: {x: -4.52855673e-08, y: .063302353, z: .997994423, w: 1.00272894e-06}
+        length: .0249334034
+        modified: 1
+    - boneName: Left_Middle_Finger_Joint_01c
+      humanName: Left Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: -45}
+        max: {x: 0, y: 0, z: 45}
+        value: {x: .0149600422, y: 0, z: .0074800211}
+        preQ: {x: .0198100228, y: .0436674133, z: .948767543, w: -.312315226}
+        postQ: {x: -.00110263412, y: .0523501374, z: .998406768, w: -.0210275408}
+        length: .0187000521
+        modified: 1
+    - boneName: Left_Ring_Finger_Joint_01a
+      humanName: Left Ring Proximal
+      limit:
+        min: {x: 0, y: -7.50000048, z: -50}
+        max: {x: 0, y: 7.50000048, z: 50}
+        value: {x: .0306668561, y: 0, z: .015333428}
+        preQ: {x: -.0158125125, y: .0352060385, z: .959079027, w: -.28049615}
+        postQ: {x: -6.36209734e-08, y: .0631598607, z: .998003423, w: 6.33923719e-07}
+        length: .0383335687
+        modified: 1
+    - boneName: Left_Ring_Finger_Joint_01b
+      humanName: Left Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: -45}
+        max: {x: 0, y: 0, z: 45}
+        value: {x: .0173605289, y: 0, z: .00868026447}
+        preQ: {x: .0195388217, y: .0432020687, z: .945014954, w: -.323571622}
+        postQ: {x: -8.97562131e-08, y: .0633120984, z: .997993708, w: 8.83823304e-07}
+        length: .0217006598
+        modified: 1
+    - boneName: Left_Ring_Finger_Joint_01c
+      humanName: Left Ring Distal
+      limit:
+        min: {x: 0, y: 0, z: -45}
+        max: {x: 0, y: 0, z: 45}
+        value: {x: .0130203962, y: 0, z: .00651019812}
+        preQ: {x: .0198135972, y: .0438466407, z: .948756337, w: -.312324077}
+        postQ: {x: -.00126473315, y: .0522514507, z: .998340845, w: -.0241620988}
+        length: .0162754953
+        modified: 1
+    - boneName: Left_Pinky_Finger_Joint_01a
+      humanName: Left Little Proximal
+      limit:
+        min: {x: 0, y: -20, z: -50}
+        max: {x: 0, y: 20, z: 50}
+        value: {x: .0244124103, y: 0, z: .0122062052}
+        preQ: {x: -.0531707294, y: .0364225991, z: .957215011, w: -.28210932}
+        postQ: {x: -7.63684511e-08, y: .0631084368, z: .998006701, w: 8.03280273e-07}
+        length: .0305155125
+        modified: 1
+    - boneName: Left_Pinky_Finger_Joint_01b
+      humanName: Left Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: -45}
+        max: {x: 0, y: 0, z: 45}
+        value: {x: .0138269756, y: 0, z: .0069134878}
+        preQ: {x: .0194692761, y: .0433595963, z: .944017112, w: -.326454461}
+        postQ: {x: -1.39698386e-09, y: .0633427799, z: .9979918, w: -6.49333742e-07}
+        length: .017283719
+        modified: 1
+    - boneName: Left_Pinky_Finger_Joint_01c
+      humanName: Left Little Distal
+      limit:
+        min: {x: 0, y: 0, z: -45}
+        max: {x: 0, y: 0, z: 45}
+        value: {x: .0103702312, y: 0, z: .00518511562}
+        preQ: {x: .019824354, y: .0441939868, z: .948734283, w: -.312341392}
+        postQ: {x: -.00158254639, y: .0520595461, z: .998181581, w: -.0303440243}
+        length: .0129627893
+        modified: 1
+    - boneName: Right_Thumb_Joint_01a
+      humanName: Right Thumb Proximal
+      limit:
+        min: {x: 0, y: -25, z: -20}
+        max: {x: 0, y: 25, z: 20}
+        value: {x: .0231404882, y: 0, z: .0115702441}
+        preQ: {x: .56079495, y: .419133991, z: -.300496012, w: .647717416}
+        postQ: {x: -.312818438, y: .0305817164, z: -.0401209109, w: -.948472261}
+        length: .0289256107
+        modified: 1
+    - boneName: Right_Thumb_Joint_01b
+      humanName: Right Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: -40}
+        max: {x: 0, y: 0, z: 35}
+        value: {x: .0173553657, y: 0, z: .00867768284}
+        preQ: {x: .293265224, y: -.091603525, z: .224960476, w: .924660563}
+        postQ: {x: -.170084, y: .0426857322, z: .287323654, w: -.941644609}
+        length: .0216942076
+        modified: 1
+    - boneName: Right_Index_Finger_Joint_01a
+      humanName: Right Index Proximal
+      limit:
+        min: {x: 0, y: -20, z: -50}
+        max: {x: 0, y: 20, z: 50}
+        value: {x: .0324273892, y: 0, z: .0162136946}
+        preQ: {x: .957981408, y: .264476329, z: -.107337177, w: .0283303242}
+        postQ: {x: -.998002708, y: 1.14313852e-05, z: 4.66941856e-07, w: -.0631705597}
+        length: .0405342355
+        modified: 1
+    - boneName: Right_Index_Finger_Joint_01b
+      humanName: Right Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: -45}
+        max: {x: 0, y: 0, z: 45}
+        value: {x: .0183558539, y: 0, z: .00917792693}
+        preQ: {x: .945225835, y: .322959095, z: -.0195553005, w: .0431639515}
+        postQ: {x: -.997994065, y: 5.89275317e-07, z: 1.75309856e-06, w: -.0633070096}
+        length: .0229448173
+        modified: 1
+    - boneName: Right_Index_Finger_Joint_01c
+      humanName: Right Index Distal
+      limit:
+        min: {x: 0, y: 0, z: -45}
+        max: {x: 0, y: 0, z: 45}
+        value: {x: .0137668913, y: 0, z: .00688344566}
+        preQ: {x: .948760927, y: .312320679, z: -.0198135227, w: .0437696427}
+        postQ: {x: -.998369575, y: -.0228511244, z: -.00119515636, w: -.0522921197}
+        length: .0172086135
+        modified: 1
+    - boneName: Right_Middle_Finger_Joint_01a
+      humanName: Right Middle Proximal
+      limit:
+        min: {x: 0, y: -7.50000048, z: -50}
+        max: {x: 0, y: 7.50000048, z: 50}
+        value: {x: .0352424011, y: 0, z: .0176212005}
+        preQ: {x: .960729361, y: .267077357, z: -.0691538006, w: .0297763795}
+        postQ: {x: -.998001873, y: -6.91005835e-06, z: -2.66067246e-07, w: -.0631848723}
+        length: .0440529995
+        modified: 1
+    - boneName: Right_Middle_Finger_Joint_01b
+      humanName: Right Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: -45}
+        max: {x: 0, y: 0, z: 45}
+        value: {x: .0199461728, y: 0, z: .00997308642}
+        preQ: {x: .945520103, y: .322101623, z: -.0195737127, w: .0431173667}
+        postQ: {x: -.997994363, y: 7.10386212e-06, z: -8.50646757e-07, w: -.0633029267}
+        length: .024932716
+        modified: 1
+    - boneName: Right_Middle_Finger_Joint_01c
+      humanName: Right Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: -45}
+        max: {x: 0, y: 0, z: 45}
+        value: {x: .0149596306, y: 0, z: .00747981528}
+        preQ: {x: .948769331, y: .312309563, z: -.0198093466, w: .0436698161}
+        postQ: {x: -.998406827, y: -.0210214313, z: -.00110338686, w: -.0523506925}
+        length: .018699538
+        modified: 1
+    - boneName: Right_Ring_Finger_Joint_01a
+      humanName: Right Ring Proximal
+      limit:
+        min: {x: 0, y: -7.50000048, z: -50}
+        max: {x: 0, y: 7.50000048, z: 50}
+        value: {x: .0306676663, y: 0, z: .0153338332}
+        preQ: {x: .961907983, y: .271318406, z: .00685328245, w: .0327483416}
+        postQ: {x: -.998003483, y: 2.52982363e-06, z: -2.76486389e-07, w: -.0631598756}
+        length: .038334582
+        modified: 1
+    - boneName: Right_Ring_Finger_Joint_01b
+      humanName: Right Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: -45}
+        max: {x: 0, y: 0, z: 45}
+        value: {x: .0173602514, y: 0, z: .0086801257}
+        preQ: {x: .945012629, y: .323578119, z: -.0195407271, w: .043202173}
+        postQ: {x: -.997993827, y: -5.95332949e-06, z: 1.94332119e-06, w: -.0633116812}
+        length: .0217003133
+        modified: 1
+    - boneName: Right_Ring_Finger_Joint_01c
+      humanName: Right Ring Distal
+      limit:
+        min: {x: 0, y: 0, z: -45}
+        max: {x: 0, y: 0, z: 45}
+        value: {x: .0130201876, y: 0, z: .00651009381}
+        preQ: {x: .948754132, y: .312330633, z: -.0198155139, w: .0438467376}
+        postQ: {x: -.998340666, y: -.0241689552, z: -.001262762, w: -.0522510707}
+        length: .0162752345
+        modified: 1
+    - boneName: Right_Pinky_Finger_Joint_01a
+      humanName: Right Little Proximal
+      limit:
+        min: {x: 0, y: -20, z: -50}
+        max: {x: 0, y: 20, z: 50}
+        value: {x: .0244129356, y: 0, z: .0122064678}
+        preQ: {x: .960396647, y: .272957474, z: .0442129895, w: .0343192481}
+        postQ: {x: -.998006701, y: 7.41380518e-07, z: -8.89995135e-07, w: -.0631083772}
+        length: .0305161681
+        modified: 1
+    - boneName: Right_Pinky_Finger_Joint_01b
+      humanName: Right Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: -45}
+        max: {x: 0, y: 0, z: 45}
+        value: {x: .0138263432, y: 0, z: .00691317162}
+        preQ: {x: .9440189, y: .326449305, z: -.0194691997, w: .0433606915}
+        postQ: {x: -.99799186, y: 4.88894693e-06, z: -6.7637302e-08, w: -.0633430481}
+        length: .0172829293
+        modified: 1
+    - boneName: Right_Pinky_Finger_Joint_01c
+      humanName: Right Little Distal
+      limit:
+        min: {x: 0, y: 0, z: -45}
+        max: {x: 0, y: 0, z: 45}
+        value: {x: .0103697581, y: 0, z: .00518487906}
+        preQ: {x: .948735893, y: .312336147, z: -.0198242869, w: .0441950895}
+        postQ: {x: -.99818176, y: -.0303384904, z: -.00158256199, w: -.0520598181}
+        length: .012962197
+        modified: 1
+    skeleton:
+    - name: Robot
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Root
+      position: {x: -2.18785635e-33, y: 1.06283081, z: .0351298526}
+      rotation: {x: .472944587, y: -.525664806, z: -.472944587, w: .525664806}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Hip
+      position: {x: .028992068, y: -.00259387214, z: 1.22991095e-17}
+      rotation: {x: .0377401859, y: .999287605, z: 5.51196334e-17, w: 1.63008619e-16}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Left_Thigh_Joint_01
+      position: {x: -.122133613, y: .0113319969, z: -.0689055547}
+      rotation: {x: .995700479, y: .0926313698, z: 6.73769248e-17, w: 7.24238846e-16}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Left_Knee_Joint_01
+      position: {x: -.371733814, y: -.00199661148, z: .0730361715}
+      rotation: {x: 4.44010621e-16, y: 8.35449275e-18, z: .0188126452, w: .999823034}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Left_Ankle_Joint_01
+      position: {x: -.434050143, y: -8.42735248e-18, z: -8.746468e-18}
+      rotation: {x: .86925447, y: .494364947, z: 3.02711212e-17, w: 5.3226485e-17}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Left_Toe_Joint_01
+      position: {x: -.137871921, y: -2.6645352e-17, z: 3.5527136e-17}
+      rotation: {x: -.227291971, y: -.669580758, z: -.227291971, w: .669580758}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Right_Thigh_Joint_01
+      position: {x: -.122133501, y: .011331954, z: .0689055994}
+      rotation: {x: -0, y: 0, z: .995700479, w: -.0926313698}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Right_Knee_Joint_01
+      position: {x: .371734113, y: -.00199670601, z: .073036395}
+      rotation: {x: 0, y: 0, z: -.0188126452, w: .999823034}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Right_Ankle_Joint_01
+      position: {x: .434049755, y: 7.89986814e-08, z: -1.7763568e-17}
+      rotation: {x: 0, y: 0, z: -.494364947, w: .86925447}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Right_Toe_Joint_01
+      position: {x: .13787201, y: 6.44108695e-08, z: -3.5527136e-17}
+      rotation: {x: 1.22199291e-08, y: -4.14810586e-09, z: -.321439385, w: .94693017}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Ribs
+      position: {x: -.0802452713, y: .000621672545, z: -9.82317013e-18}
+      rotation: {x: 0, y: 0, z: -.00937534776, w: .999956071}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Left_Shoulder_Joint_01
+      position: {x: -.24796544, y: -.0189683326, z: .131307259}
+      rotation: {x: -.410582304, y: .447834492, z: .536756396, w: .585456371}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Left_Upper_Arm_Joint_01
+      position: {x: -.0635852665, y: 0, z: -3.10862448e-17}
+      rotation: {x: .0810573399, y: .12253882, z: .0857569054, w: .985423625}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Left_Forearm_Joint_01
+      position: {x: -.238371104, y: .0353246704, z: -.00126056455}
+      rotation: {x: -.00227935379, y: -.0410712101, z: -.526821554, w: .84897995}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Left_Wrist_Joint_01
+      position: {x: -.176925823, y: -.248301715, z: .0419350788}
+      rotation: {x: -.00276813749, y: .00809799042, z: .462680191, w: .886484027}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Left_Index_Finger_Joint_01a
+      position: {x: -.0701322183, y: .0124753257, z: .0255052447}
+      rotation: {x: .0102327066, y: .00696108537, z: -.00866493769, w: .999885917}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Left_Index_Finger_Joint_01b
+      position: {x: -.0405339487, y: -2.33146828e-17, z: 9.92263839e-19}
+      rotation: {x: .000711358734, y: .000479860872, z: .011196685, w: .999936938}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Left_Index_Finger_Joint_01c
+      position: {x: -.0229451396, y: -3.19098593e-16, z: 9.77516636e-18}
+      rotation: {x: -.0110166054, y: -.000252159196, z: -.0228816289, w: .999677479}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Left_Middle_Finger_Joint_01a
+      position: {x: -.0718098655, y: .0124753257, z: .00505481893}
+      rotation: {x: .0102417199, y: .00672140811, z: -.00870271865, w: .999887109}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Left_Middle_Finger_Joint_01b
+      position: {x: -.0440528281, y: 2.220446e-18, z: 1.31478208e-18}
+      rotation: {x: .000649813446, y: .000440957752, z: .0103045162, w: .999946594}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Left_Middle_Finger_Joint_01c
+      position: {x: -.0249333773, y: 1.4801235e-16, z: -4.9960034e-18}
+      rotation: {x: -.0109563544, y: -.00023076385, z: -.0210561678, w: .999718249}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Left_Pinky_Finger_Joint_01a
+      position: {x: -.0721200481, y: .0124753257, z: -.0332361907}
+      rotation: {x: .0101916166, y: .00790770072, z: -.00853110664, w: .999880433}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Left_Pinky_Finger_Joint_01b
+      position: {x: -.0305155125, y: -3.15025781e-17, z: 2.47200941e-18}
+      rotation: {x: .000973835588, y: .000640973856, z: .0148621332, w: .999888897}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Left_Pinky_Finger_Joint_01c
+      position: {x: -.0172837134, y: -3.86662229e-16, z: 1.52742391e-17}
+      rotation: {x: -.0112725943, y: -.000342671672, z: -.0303826835, w: .999474704}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Left_Ring_Finger_Joint_01a
+      position: {x: -.0722572058, y: .0124753257, z: -.014861824}
+      rotation: {x: .0102260066, y: .00713092694, z: -.00863911677, w: .999884963}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Left_Ring_Finger_Joint_01b
+      position: {x: -.0383335873, y: -2.4980017e-18, z: 4.41263923e-18}
+      rotation: {x: .000756177469, y: .000507914403, z: .0118389875, w: .999929488}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Left_Ring_Finger_Joint_01c
+      position: {x: -.021700656, y: -6.47745087e-17, z: 8.27463095e-18}
+      rotation: {x: -.0110604241, y: -.000267697003, z: -.024194574, w: .999646068}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Left_Thumb_Joint_01a
+      position: {x: -.0468873158, y: -.00486531109, z: .0469883345}
+      rotation: {x: .381583214, y: .381183654, z: -.197721139, w: .818535089}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Left_Thumb_Joint_01b
+      position: {x: -.0287782475, y: -.00164805842, z: -.00240386301}
+      rotation: {x: -.420362532, y: -.371804148, z: .0835276917, w: .823456287}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Neck
+      position: {x: -.395399421, y: 1.28785867e-16, z: -8.90155064e-17}
+      rotation: {x: 0, y: 0, z: -.151223585, w: .988499582}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Head
+      position: {x: -.0795931146, y: 0, z: -2.09621381e-17}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Right_Shoulder_Joint_01
+      position: {x: -.247969925, y: -.0189679097, z: -.131306991}
+      rotation: {x: .447834492, y: .410582304, z: -.585456371, w: .536756396}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Right_Upper_Arm_Joint_01
+      position: {x: .0635855645, y: 2.84217088e-16, z: -3.92599446e-08}
+      rotation: {x: -.0620069057, y: .0971060172, z: .0206019096, w: .993126929}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Right_Forearm_Joint_01
+      position: {x: .240620226, y: .00514373928, z: -.012117967}
+      rotation: {x: .78327322, y: .0116710188, z: .00326981535, w: .62155956}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Right_Wrist_Joint_01
+      position: {x: .305883735, y: -.0331729203, z: .00706654601}
+      rotation: {x: -.7051211, y: -.00824209582, z: .0129015539, w: .708921611}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Right_Index_Finger_Joint_01a
+      position: {x: .0694020092, y: -.0138474749, z: -.0267640352}
+      rotation: {x: .0103117013, y: .0158601645, z: -.0186141189, w: .999647796}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Right_Index_Finger_Joint_01b
+      position: {x: .0405342206, y: -9.35433206e-07, z: 2.2560922e-08}
+      rotation: {x: .000711358734, y: .000479860872, z: .011196685, w: .999936938}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Right_Index_Finger_Joint_01c
+      position: {x: .0229448024, y: -7.9775738e-08, z: -7.1668687e-08}
+      rotation: {x: -.0110166054, y: -.000252159196, z: -.0228816289, w: .999677479}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Right_Middle_Finger_Joint_01a
+      position: {x: .0714474693, y: -.0138888024, z: -.00634721341}
+      rotation: {x: .0103175482, y: .0156253483, z: -.0186699741, w: .999650359}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Right_Middle_Finger_Joint_01b
+      position: {x: .0440530181, y: 6.33701404e-07, z: -1.95757313e-08}
+      rotation: {x: .000649813446, y: .000440957752, z: .0103045162, w: .999946594}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Right_Middle_Finger_Joint_01c
+      position: {x: .0249327328, y: -3.78608348e-07, z: 6.71087363e-08}
+      rotation: {x: -.0109563544, y: -.00023076385, z: -.0210561678, w: .999718249}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Right_Pinky_Finger_Joint_01a
+      position: {x: .0724464282, y: -.0139078433, z: .0319320038}
+      rotation: {x: .0102807963, y: .0168105923, z: -.0184925273, w: .999634802}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Right_Pinky_Finger_Joint_01b
+      position: {x: .0305161439, y: -4.78116e-08, z: 6.06602839e-08}
+      rotation: {x: .000973835588, y: .000640973856, z: .0148621332, w: .999888897}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Right_Pinky_Finger_Joint_01c
+      position: {x: .0172829479, y: -1.95356151e-07, z: 1.46504391e-08}
+      rotation: {x: -.0112725943, y: -.000342671672, z: -.0303826835, w: .999474704}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Right_Ring_Finger_Joint_01a
+      position: {x: .0722524822, y: -.0139042325, z: .0135582108}
+      rotation: {x: .0103066219, y: .016033005, z: -.0185990017, w: .999645412}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Right_Ring_Finger_Joint_01b
+      position: {x: .0383345708, y: -1.48944338e-07, z: 2.93836546e-08}
+      rotation: {x: .000756177469, y: .000507914403, z: .0118389875, w: .999929488}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Right_Ring_Finger_Joint_01c
+      position: {x: .0217003096, y: 2.02178668e-07, z: -9.37706375e-08}
+      rotation: {x: -.0110604241, y: -.000267697003, z: -.024194574, w: .999646068}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Right_Thumb_Joint_01a
+      position: {x: .0461209379, y: .00395598775, z: -.0478250794}
+      rotation: {x: .383606344, y: .384773076, z: -.209182531, w: .81304276}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    - name: Right_Thumb_Joint_01b
+      position: {x: .0287784021, y: .00164802861, z: .00240408769}
+      rotation: {x: .122744381, y: -.0850149319, z: .318449587, w: .93610692}
+      scale: {x: 1, y: 1, z: 1}
+      transformModified: 1
+    handles: []
+    armTwist: .5
+    foreArmTwist: .5
+    upperLegTwist: .5
+    legTwist: .5
+    armStretch: .0500000007
+    legStretch: .0500000007
+    feetSpacing: 0
+    rootMotionBoneName: 
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  additionalBone: 1
+  animationType: 3
+  userData: 

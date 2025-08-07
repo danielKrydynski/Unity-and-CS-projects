@@ -1,0 +1,24 @@
+C:\Documents and Settings\Jim Hart\My Documents\Visual Studio 2010\Projects\Session 1.6\Demo 02 Mended MoodLight\MoodLight\bin\x86\Debug\MoodLight.exe
+C:\Documents and Settings\Jim Hart\My Documents\Visual Studio 2010\Projects\Session 1.6\Demo 02 Mended MoodLight\MoodLight\bin\x86\Debug\MoodLight.pdb
+C:\Documents and Settings\Jim Hart\My Documents\Visual Studio 2010\Projects\Session 1.6\Demo 02 Mended MoodLight\MoodLight\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\Jim Hart\My Documents\Visual Studio 2010\Projects\Session 1.6\Demo 02 Mended MoodLight\MoodLight\obj\x86\Debug\Microsoft.Xna.Framework.RuntimeProfile.txt
+C:\Documents and Settings\Jim Hart\My Documents\Visual Studio 2010\Projects\Session 1.6\Demo 02 Mended MoodLight\MoodLight\obj\x86\Debug\MoodLight.exe
+C:\Documents and Settings\Jim Hart\My Documents\Visual Studio 2010\Projects\Session 1.6\Demo 02 Mended MoodLight\MoodLight\obj\x86\Debug\MoodLight.pdb
+C:\Documents and Settings\Jim Hart\My Documents\Visual Studio 2010\Projects\Session 1.7\Demo 02 Pulsing MoodLight\MoodLight\bin\x86\Debug\MoodLight.exe
+C:\Documents and Settings\Jim Hart\My Documents\Visual Studio 2010\Projects\Session 1.7\Demo 02 Pulsing MoodLight\MoodLight\bin\x86\Debug\MoodLight.pdb
+C:\Documents and Settings\Jim Hart\My Documents\Visual Studio 2010\Projects\Session 1.7\Demo 02 Pulsing MoodLight\MoodLight\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\Jim Hart\My Documents\Visual Studio 2010\Projects\Session 1.7\Demo 02 Pulsing MoodLight\MoodLight\obj\x86\Debug\Microsoft.Xna.Framework.RuntimeProfile.txt
+C:\Documents and Settings\Jim Hart\My Documents\Visual Studio 2010\Projects\Session 1.7\Demo 02 Pulsing MoodLight\MoodLight\obj\x86\Debug\MoodLight.exe
+C:\Documents and Settings\Jim Hart\My Documents\Visual Studio 2010\Projects\Session 1.7\Demo 02 Pulsing MoodLight\MoodLight\obj\x86\Debug\MoodLight.pdb
+C:\Users\dfk318\Desktop\PulsingLight\PulsingLight\MoodLight\bin\x86\Debug\MoodLight.exe
+C:\Users\dfk318\Desktop\PulsingLight\PulsingLight\MoodLight\bin\x86\Debug\MoodLight.pdb
+C:\Users\dfk318\Desktop\PulsingLight\PulsingLight\MoodLight\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Users\dfk318\Desktop\PulsingLight\PulsingLight\MoodLight\obj\x86\Debug\Microsoft.Xna.Framework.RuntimeProfile.txt
+C:\Users\dfk318\Desktop\PulsingLight\PulsingLight\MoodLight\obj\x86\Debug\MoodLight.exe
+C:\Users\dfk318\Desktop\PulsingLight\PulsingLight\MoodLight\obj\x86\Debug\MoodLight.pdb
+J:\PulsingLight\PulsingLight\MoodLight\bin\x86\Debug\MoodLight.exe
+J:\PulsingLight\PulsingLight\MoodLight\bin\x86\Debug\MoodLight.pdb
+J:\PulsingLight\PulsingLight\MoodLight\obj\x86\Debug\ResolveAssemblyReference.cache
+J:\PulsingLight\PulsingLight\MoodLight\obj\x86\Debug\Microsoft.Xna.Framework.RuntimeProfile.txt
+J:\PulsingLight\PulsingLight\MoodLight\obj\x86\Debug\MoodLight.exe
+J:\PulsingLight\PulsingLight\MoodLight\obj\x86\Debug\MoodLight.pdb

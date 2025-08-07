@@ -1,0 +1,24 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual C# Express 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ColorButtons", "ColorButtons\ColorButtons.csproj", "{37C85DCB-3D7B-4E8B-A513-0F19EF5773BC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ColorButtonsContent", "ColorButtons\Content\ColorButtonsContent.contentproj", "{8D6F360A-8365-4C73-B3D8-9A54F7F3DFC1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{37C85DCB-3D7B-4E8B-A513-0F19EF5773BC}.Debug|x86.ActiveCfg = Debug|x86
+		{37C85DCB-3D7B-4E8B-A513-0F19EF5773BC}.Debug|x86.Build.0 = Debug|x86
+		{37C85DCB-3D7B-4E8B-A513-0F19EF5773BC}.Release|x86.ActiveCfg = Release|x86
+		{37C85DCB-3D7B-4E8B-A513-0F19EF5773BC}.Release|x86.Build.0 = Release|x86
+		{8D6F360A-8365-4C73-B3D8-9A54F7F3DFC1}.Debug|x86.ActiveCfg = Debug|x86
+		{8D6F360A-8365-4C73-B3D8-9A54F7F3DFC1}.Release|x86.ActiveCfg = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

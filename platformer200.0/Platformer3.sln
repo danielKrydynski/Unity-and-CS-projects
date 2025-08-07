@@ -1,0 +1,72 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Platformer3", "Platformer3\Platformer3.csproj", "{439196EC-E490-4168-A9FA-567097E857E5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Xbox 360 Copy of Platformer3", "Platformer3\Xbox 360 Copy of Platformer3.csproj", "{9136508C-EEA3-46DA-A185-53709E781628}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Platformer3HighResolutionContent", "Platformer3\HighResolutionContent\Platformer3HighResolutionContent.contentproj", "{1C529DB2-5753-45CE-9C09-59FEB0B47901}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Platformer3SharedContent", "Platformer3\SharedContent\Platformer3SharedContent.contentproj", "{82B4E6C2-7B76-409C-ABC4-FEAC228E3F0A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Mixed Platforms = Debug|Mixed Platforms
+		Debug|x86 = Debug|x86
+		Debug|Xbox 360 = Debug|Xbox 360
+		Debug|Zune = Debug|Zune
+		Release|Mixed Platforms = Release|Mixed Platforms
+		Release|x86 = Release|x86
+		Release|Xbox 360 = Release|Xbox 360
+		Release|Zune = Release|Zune
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{439196EC-E490-4168-A9FA-567097E857E5}.Debug|Mixed Platforms.ActiveCfg = Debug|x86
+		{439196EC-E490-4168-A9FA-567097E857E5}.Debug|Mixed Platforms.Build.0 = Debug|x86
+		{439196EC-E490-4168-A9FA-567097E857E5}.Debug|x86.ActiveCfg = Debug|x86
+		{439196EC-E490-4168-A9FA-567097E857E5}.Debug|x86.Build.0 = Debug|x86
+		{439196EC-E490-4168-A9FA-567097E857E5}.Debug|Xbox 360.ActiveCfg = Debug|x86
+		{439196EC-E490-4168-A9FA-567097E857E5}.Debug|Zune.ActiveCfg = Debug|x86
+		{439196EC-E490-4168-A9FA-567097E857E5}.Release|Mixed Platforms.ActiveCfg = Release|x86
+		{439196EC-E490-4168-A9FA-567097E857E5}.Release|Mixed Platforms.Build.0 = Release|x86
+		{439196EC-E490-4168-A9FA-567097E857E5}.Release|x86.ActiveCfg = Release|x86
+		{439196EC-E490-4168-A9FA-567097E857E5}.Release|x86.Build.0 = Release|x86
+		{439196EC-E490-4168-A9FA-567097E857E5}.Release|Xbox 360.ActiveCfg = Release|x86
+		{439196EC-E490-4168-A9FA-567097E857E5}.Release|Zune.ActiveCfg = Release|x86
+		{9136508C-EEA3-46DA-A185-53709E781628}.Debug|Mixed Platforms.ActiveCfg = Debug|Xbox 360
+		{9136508C-EEA3-46DA-A185-53709E781628}.Debug|Mixed Platforms.Build.0 = Debug|Xbox 360
+		{9136508C-EEA3-46DA-A185-53709E781628}.Debug|Mixed Platforms.Deploy.0 = Debug|Xbox 360
+		{9136508C-EEA3-46DA-A185-53709E781628}.Debug|x86.ActiveCfg = Debug|Xbox 360
+		{9136508C-EEA3-46DA-A185-53709E781628}.Debug|Xbox 360.ActiveCfg = Debug|Xbox 360
+		{9136508C-EEA3-46DA-A185-53709E781628}.Debug|Xbox 360.Build.0 = Debug|Xbox 360
+		{9136508C-EEA3-46DA-A185-53709E781628}.Debug|Xbox 360.Deploy.0 = Debug|Xbox 360
+		{9136508C-EEA3-46DA-A185-53709E781628}.Debug|Zune.ActiveCfg = Debug|Xbox 360
+		{9136508C-EEA3-46DA-A185-53709E781628}.Release|Mixed Platforms.ActiveCfg = Release|Xbox 360
+		{9136508C-EEA3-46DA-A185-53709E781628}.Release|Mixed Platforms.Build.0 = Release|Xbox 360
+		{9136508C-EEA3-46DA-A185-53709E781628}.Release|Mixed Platforms.Deploy.0 = Release|Xbox 360
+		{9136508C-EEA3-46DA-A185-53709E781628}.Release|x86.ActiveCfg = Release|Xbox 360
+		{9136508C-EEA3-46DA-A185-53709E781628}.Release|Xbox 360.ActiveCfg = Release|Xbox 360
+		{9136508C-EEA3-46DA-A185-53709E781628}.Release|Xbox 360.Build.0 = Release|Xbox 360
+		{9136508C-EEA3-46DA-A185-53709E781628}.Release|Xbox 360.Deploy.0 = Release|Xbox 360
+		{9136508C-EEA3-46DA-A185-53709E781628}.Release|Zune.ActiveCfg = Release|Xbox 360
+		{1C529DB2-5753-45CE-9C09-59FEB0B47901}.Debug|Mixed Platforms.ActiveCfg = Debug|x86
+		{1C529DB2-5753-45CE-9C09-59FEB0B47901}.Debug|x86.ActiveCfg = Debug|x86
+		{1C529DB2-5753-45CE-9C09-59FEB0B47901}.Debug|Xbox 360.ActiveCfg = Debug|x86
+		{1C529DB2-5753-45CE-9C09-59FEB0B47901}.Debug|Zune.ActiveCfg = Debug|x86
+		{1C529DB2-5753-45CE-9C09-59FEB0B47901}.Release|Mixed Platforms.ActiveCfg = Release|x86
+		{1C529DB2-5753-45CE-9C09-59FEB0B47901}.Release|x86.ActiveCfg = Release|x86
+		{1C529DB2-5753-45CE-9C09-59FEB0B47901}.Release|Xbox 360.ActiveCfg = Release|x86
+		{1C529DB2-5753-45CE-9C09-59FEB0B47901}.Release|Zune.ActiveCfg = Release|x86
+		{82B4E6C2-7B76-409C-ABC4-FEAC228E3F0A}.Debug|Mixed Platforms.ActiveCfg = Debug|x86
+		{82B4E6C2-7B76-409C-ABC4-FEAC228E3F0A}.Debug|x86.ActiveCfg = Debug|x86
+		{82B4E6C2-7B76-409C-ABC4-FEAC228E3F0A}.Debug|Xbox 360.ActiveCfg = Debug|x86
+		{82B4E6C2-7B76-409C-ABC4-FEAC228E3F0A}.Debug|Zune.ActiveCfg = Debug|x86
+		{82B4E6C2-7B76-409C-ABC4-FEAC228E3F0A}.Release|Mixed Platforms.ActiveCfg = Release|x86
+		{82B4E6C2-7B76-409C-ABC4-FEAC228E3F0A}.Release|x86.ActiveCfg = Release|x86
+		{82B4E6C2-7B76-409C-ABC4-FEAC228E3F0A}.Release|Xbox 360.ActiveCfg = Release|x86
+		{82B4E6C2-7B76-409C-ABC4-FEAC228E3F0A}.Release|Zune.ActiveCfg = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

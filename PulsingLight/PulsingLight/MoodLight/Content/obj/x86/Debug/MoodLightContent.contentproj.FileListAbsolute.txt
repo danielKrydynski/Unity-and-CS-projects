@@ -1,0 +1,4 @@
+C:\Documents and Settings\Jim Hart\My Documents\Visual Studio 2010\Projects\Session 1.6\Demo 02 Mended MoodLight\MoodLight\Content\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\Jim Hart\My Documents\Visual Studio 2010\Projects\Session 1.7\Demo 02 Pulsing MoodLight\MoodLight\Content\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Users\dfk318\Desktop\PulsingLight\PulsingLight\MoodLight\Content\obj\x86\Debug\ResolveAssemblyReference.cache
+J:\PulsingLight\PulsingLight\MoodLight\Content\obj\x86\Debug\ResolveAssemblyReference.cache
